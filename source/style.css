@@ -1,0 +1,88 @@
+:root {
+  --bg: #0b0a08;
+  --panel: #16130d;
+  --line: #3a2f17;
+  --gold: #d4a73a;
+  --gold-hi: #f6d77a;
+  --text: #ece4d0;
+  --muted: #a99d82;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 17px/1.6 Georgia, "Times New Roman", serif;
+  background-image: radial-gradient(ellipse at 50% -10%, #2a2110 0%, transparent 60%);
+  min-height: 100vh; display: flex; flex-direction: column;
+}
+a { color: var(--gold-hi); }
+header {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 10px; padding: 14px 22px; border-bottom: 1px solid var(--line);
+  background: linear-gradient(#17130b, #0d0b07);
+}
+.brand { color: var(--gold-hi); text-decoration: none; font-size: 20px; font-weight: bold; letter-spacing: .5px; }
+.mark {
+  display: inline-block; padding: 1px 7px; margin-right: 6px; border-radius: 6px; font-size: 14px;
+  color: #1a1407; background: linear-gradient(#f6d77a, #b98a26);
+  box-shadow: inset 0 -2px 0 #7a5714, 0 2px 6px #0008;
+}
+nav { display: flex; gap: 4px; flex-wrap: wrap; }
+nav a {
+  color: var(--text); text-decoration: none; padding: 5px 12px; border-radius: 8px;
+  font-family: system-ui, sans-serif; font-size: 15px;
+}
+nav a:hover { background: #241d10; }
+nav a.on { color: #1a1407; background: linear-gradient(#f6d77a, #c39431); box-shadow: inset 0 -2px 0 #7a5714; }
+main { flex: 1; width: 100%; max-width: 860px; margin: 0 auto; padding: 28px 22px 48px; }
+footer {
+  border-top: 1px solid var(--line); padding: 18px 22px; text-align: center;
+  color: var(--muted); font: 14px system-ui, sans-serif;
+}
+
+/* legal and support pages */
+.doc main {
+  background: var(--panel); border: 1px solid var(--line); border-radius: 14px;
+  margin-top: 26px; margin-bottom: 26px; box-shadow: 0 10px 30px #0009, inset 0 1px 0 #2d2412;
+}
+.doc h1 { color: var(--gold-hi); font-size: 34px; margin: 4px 0 6px; }
+.doc h2 { color: var(--gold); font-size: 22px; margin: 34px 0 8px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+.doc li { margin: 6px 0; }
+.doc strong { color: #fff3d6; }
+.draft {
+  font: 15px system-ui, sans-serif; color: #1a1407; padding: 10px 14px; border-radius: 10px; margin-bottom: 18px;
+  background: linear-gradient(#f6d77a, #d4a73a); box-shadow: inset 0 -2px 0 #8a6417;
+}
+table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 15px; display: block; overflow-x: auto; }
+th, td { text-align: left; vertical-align: top; padding: 8px 10px; border: 1px solid var(--line); }
+th { background: #241d10; color: var(--gold-hi); }
+
+/* home */
+.hero { text-align: center; padding: 10px 0 20px; }
+.palace { max-width: 440px; margin: 0 auto; filter: drop-shadow(0 14px 18px #000c); }
+.palace svg { width: 100%; height: auto; display: block; }
+.hero h1 {
+  font-size: clamp(40px, 9vw, 68px); margin: 10px 0 4px; letter-spacing: 1px;
+  background: linear-gradient(#fff1bf, #e0b34a 55%, #8a6417); -webkit-background-clip: text;
+  background-clip: text; color: transparent; text-shadow: 0 4px 14px #d4a73a33;
+}
+.tag { font-size: 22px; margin: 0; }
+.soon { color: var(--muted); font: 16px system-ui, sans-serif; margin-top: 6px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 30px 0; }
+.card {
+  background: linear-gradient(#1d180e, #121009); border: 1px solid var(--line); border-radius: 14px;
+  padding: 18px 18px 8px; box-shadow: 0 8px 20px #0009, inset 0 1px 0 #3a2f17;
+}
+.card h2 { color: var(--gold-hi); font-size: 20px; margin: 8px 0 4px; }
+.card p { margin: 0 0 10px; color: var(--text); }
+.num {
+  width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; font-weight: bold;
+  color: #1a1407; background: radial-gradient(circle at 35% 30%, #fff1bf, #d4a73a 60%, #8a6417);
+  box-shadow: 0 3px 6px #000a;
+}
+.fine { text-align: center; color: var(--muted); font: 14px/1.5 system-ui, sans-serif; }
+
+@media (max-width: 600px) {
+  .doc main { width: calc(100% - 20px); padding: 20px 16px 36px; }
+  .doc h1 { font-size: 28px; }
+}
