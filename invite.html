@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>You're invited | Palace of 80%</title>
+<meta name="description" content="A friend invited you to Palace of 80%. Enter their invite code for bonus dust.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="doc">
+<header><a class="brand" href="index.html"><span class="mark">80%</span> Palace of 80%</a>
+<nav><a href="index.html">Home</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a></nav></header>
+<main>
+<section class="invite">
+  <h1>You're invited</h1>
+  <p class="lead">A friend invited you to <strong>Palace of 80%</strong>, a game where players build palaces and share 80% of the app's ad revenue.</p>
+  <div class="codebox" id="codebox" hidden>
+    <div class="codelabel">Your invite code</div>
+    <div class="code" id="code"></div>
+    <button type="button" class="copy" id="copy">Copy code</button>
+  </div>
+  <ol class="steps">
+    <li>Get Palace of 80% for Android. <span class="soon">Coming soon to Google Play.</span></li>
+    <li>When the app asks <em>"Got an invite code?"</em>, enter the code above. You can also enter it later in <strong>More</strong>, within your first 7 days.</li>
+    <li>You get bonus dust to start building, and your friend gets a thank-you once you've played a little.</li>
+  </ol>
+  <p class="fine">Players must be 18 or older and in the United States. Earnings are estimates and never guaranteed. Invite codes can be used once per player and per phone. See the <a href="terms.html">Terms of Service</a>.</p>
+</section>
+<script>
+(function () {
+  var raw = new URLSearchParams(location.search).get("code") || "";
+  var code = raw.toUpperCase().replace(/[^A-Z0-9*]/g, "").slice(0, 17);
+  if (!/^\*?[A-Z0-9]{3,16}$/.test(code)) return;
+  document.getElementById("code").textContent = code;
+  document.getElementById("codebox").hidden = false;
+  var btn = document.getElementById("copy");
+  btn.addEventListener("click", function () {
+    var done = function () { btn.textContent = "Copied!"; setTimeout(function () { btn.textContent = "Copy code"; }, 2000); };
+    if (navigator.clipboard) { navigator.clipboard.writeText(code).then(done, function () {}); }
+  });
+})();
+</script>
+
+</main>
+<footer>&copy; 2026 Idea Consolidation LLC &middot; Oakland County, Michigan &middot;
+<a href="mailto:palaceof80@gmail.com">palaceof80@gmail.com</a></footer>
+</body>
+</html>

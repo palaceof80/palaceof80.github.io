@@ -86,3 +86,23 @@ th { background: #241d10; color: var(--gold-hi); }
   .doc main { width: calc(100% - 20px); padding: 20px 16px 36px; }
   .doc h1 { font-size: 28px; }
 }
+
+/* invite page */
+.invite { text-align: center; }
+.invite .lead { font-size: 19px; }
+.codebox {
+  margin: 22px auto; max-width: 420px; padding: 18px; border-radius: 14px;
+  border: 1px solid var(--line); background: linear-gradient(#1d180e, #121009); box-shadow: inset 0 1px 0 #3a2f17;
+}
+.codelabel { color: var(--muted); font: 14px system-ui, sans-serif; text-transform: uppercase; letter-spacing: 1px; }
+.code {
+  font-size: 44px; font-weight: bold; letter-spacing: 3px; margin: 6px 0 12px;
+  background: linear-gradient(#fff1bf, #e0b34a 55%, #8a6417); -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.copy {
+  font: 17px system-ui, sans-serif; padding: 10px 26px; border: 0; border-radius: 10px; cursor: pointer;
+  color: #1a1407; background: linear-gradient(#f6d77a, #c39431); box-shadow: inset 0 -2px 0 #7a5714;
+}
+.steps { text-align: left; max-width: 560px; margin: 20px auto; }
+.steps li { margin: 10px 0; }
+.invite .soon { color: var(--muted); font: 15px system-ui, sans-serif; }

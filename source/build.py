@@ -62,6 +62,11 @@ for slug, title, legal, desc in docs:
     (OUT / f"{slug}.html").write_text(
         page(f"{title} | Palace of 80%", body, f"{slug}.html", desc), encoding="utf-8")
 
+invite = (SRC / "invite.html").read_text(encoding="utf-8")
+(OUT / "invite.html").write_text(
+    page("You're invited | Palace of 80%", invite, "", "A friend invited you to Palace of 80%. Enter their invite code for bonus dust."),
+    encoding="utf-8")
+
 home = (SRC / "home.html").read_text(encoding="utf-8")
 (OUT / "index.html").write_text(
     page("Palace of 80% | Build a palace, share the ad revenue", home, "index.html",
