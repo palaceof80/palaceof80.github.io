@@ -4,6 +4,9 @@ Need help with Palace of 80%? Email **[palaceof80@gmail.com](mailto:palaceof80@g
 
 ## Common questions
 
+**Where is Palace of 80% available?**
+Right now, only in the United States. We hope to add more countries later.
+
 **Why is my estimated earning different from my payout?**
 The figures in the app are estimates. Your earnings become final only after our advertising partners pay us for that month, usually one to two months later. See Section 7 of the [Terms of Service](terms.html).
 

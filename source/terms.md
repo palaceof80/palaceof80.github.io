@@ -14,7 +14,7 @@ We may update these Terms from time to time. We will post the new version in the
 
 - You must be at least 18 years old, or the age of majority where you live if that is higher.
 - You must be legally able to enter into this agreement, and not barred from using the Service under the laws of your country.
-- Earnings and payouts are available only where we offer them. We may limit or decline payouts in some countries or regions to comply with law or with our payment providers' rules.
+- The Service, including earnings and payouts, is currently offered only to people located in the United States. We may offer it in more countries later. We may limit or decline payouts in some countries or regions to comply with law or with our payment providers' rules.
 
 ## 3. Your account
 

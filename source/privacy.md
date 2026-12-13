@@ -82,7 +82,7 @@ The Service is not meant for anyone under 18, and the age check at sign-up block
 
 ## 8. Where your information is processed
 
-We are based in the United States, and your information is stored and processed here.
+We are based in the United States, and your information is stored and processed here. The Service is currently offered only in the United States. If we offer it in other countries, we will update this Policy first.
 
 ## 9. Changes to this Policy
 
