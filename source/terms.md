@@ -70,7 +70,7 @@ You earn dust by watching ads and playing minigames, spend dust on sections of y
 
 **Financial reports.** We publish monthly figures for revenue received, the player pool, the reserve and our share in the More section of the app.
 
-## 8. Changes to rates and the revenue split
+## 8. Changes to rates, features and the revenue split
 
 **Game rates can change at any time.** To keep the game fair and sustainable, we may change any rate, price, limit or reward in the Service at any time, with or without notice. This includes, for example:
 
@@ -80,6 +80,8 @@ You earn dust by watching ads and playing minigames, spend dust on sections of y
 - minigame rules, difficulty and rewards.
 
 Changes apply from when they take effect and do not undo dust or points already earned, unless they correct an error or abuse (Sections 9 and 10).
+
+**Features can change or be removed.** We may also change, limit or remove whole features of the Service at any time, for example re-rolling palace sections, a minigame, the daily login reward or invite codes. This may happen because of a change in the law or in how the law or an app store, advertising or payment partner's rules apply to apps like this one (for example, if a feature could be treated as gambling), or to protect players or the Service. Whenever we change or remove a feature for one of these reasons, we will give the specific reason in the app when the change takes effect, or, if that is not possible, as soon as we reasonably can. Removing a feature does not undo dust or points already earned. Dust already spent on a removed feature is not refunded, and results already received (such as a section's rarity) stay as they are, unless our explanation says otherwise.
 
 **The revenue split needs at least one month's notice.** We will not change the percentages in Section 7 (80% player pool, 5% reserve, 15% to us) without giving at least 30 days' notice in the app before the change takes effect. A change applies only to revenue for months that start after the notice period ends.
 
