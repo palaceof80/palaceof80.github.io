@@ -1,0 +1,627 @@
+{
+	"corridors": {
+		"arrow": 30,
+		"base_damage": 10,
+		"base_hp": 100,
+		"blurb": "100 floors of dark rooms, monsters and gold. Stand still to shoot, move to dodge, and know when to leave.",
+		"bomb_radius": 1.5,
+		"boss_hp": 200,
+		"boss_touch": 60,
+		"death_keep_pct": 10,
+		"deep": [
+			{
+				"dmg": 1.0,
+				"floor": 1,
+				"hp": 1.0,
+				"normal_hp": 10,
+				"normal_touch": 40,
+				"phase": 1,
+				"rooms": "3 x 3"
+			},
+			{
+				"dmg": 1.48,
+				"floor": 5,
+				"hp": 6.89864830730607,
+				"normal_hp": 69,
+				"normal_touch": 59,
+				"phase": 1,
+				"rooms": "3 x 3"
+			},
+			{
+				"dmg": 2.08,
+				"floor": 10,
+				"hp": 15.8489319246111,
+				"normal_hp": 158,
+				"normal_touch": 83,
+				"phase": 2,
+				"rooms": "3 x 4"
+			},
+			{
+				"dmg": 3.88,
+				"floor": 25,
+				"hp": 47.591348467897,
+				"normal_hp": 476,
+				"normal_touch": 155,
+				"phase": 5,
+				"rooms": "5 x 5"
+			},
+			{
+				"dmg": 6.88,
+				"floor": 50,
+				"hp": 109.336207394328,
+				"normal_hp": 1093,
+				"normal_touch": 275,
+				"phase": 10,
+				"rooms": "7 x 8"
+			},
+			{
+				"dmg": 9.88,
+				"floor": 75,
+				"hp": 177.858045733448,
+				"normal_hp": 1779,
+				"normal_touch": 395,
+				"phase": 15,
+				"rooms": "10 x 10"
+			},
+			{
+				"dmg": 12.88,
+				"floor": 100,
+				"hp": 251.188643150958,
+				"normal_hp": 2512,
+				"normal_touch": 515,
+				"phase": 20,
+				"rooms": "12 x 13"
+			}
+		],
+		"dust": {
+			"boss": 10,
+			"elite": 2,
+			"new_floor": 5,
+			"room": 1
+		},
+		"enemies": [
+			{
+				"elite_hp": 20,
+				"elite_touch": 40,
+				"hp": 10,
+				"id": "slime",
+				"name": "Slime",
+				"text": "Wanders about at random. Elite: splits into two slimes when beaten (they pay no gold).",
+				"touch": 40
+			},
+			{
+				"elite_hp": 30,
+				"elite_touch": 60,
+				"hp": 10,
+				"id": "bull",
+				"name": "Bull",
+				"text": "Charges in a straight line once it sees you, after a short wind-up.",
+				"touch": 40
+			},
+			{
+				"elite_hp": 30,
+				"elite_touch": 80,
+				"hp": 10,
+				"id": "sword",
+				"name": "Sword goblin",
+				"text": "Sword goblin: walks straight at you and hits hard.",
+				"touch": 60
+			},
+			{
+				"elite_hp": 20,
+				"elite_touch": 40,
+				"hp": 10,
+				"id": "archer",
+				"name": "Archer goblin",
+				"text": "Archer goblin: aims (a red line shows where) and fires an arrow. Elite: three arrows in a cone.",
+				"touch": 40
+			}
+		],
+		"floors": 100,
+		"gold": {
+			"boss": 10,
+			"elite": 3,
+			"normal": 1
+		},
+		"groups": [
+			{
+				"name": "Survival",
+				"upgrades": [
+					{
+						"at1": "110 max HP",
+						"at10": "200 max HP",
+						"base": 10,
+						"blurb": "+10 max HP.",
+						"costs": [
+							10,
+							20,
+							30,
+							40,
+							50
+						],
+						"grow": "add",
+						"id": "hp",
+						"max": 0,
+						"name": "HP",
+						"step": 10
+					},
+					{
+						"at1": "10 armor (hits do 91%)",
+						"at10": "100 armor (hits do 50%)",
+						"base": 1000,
+						"blurb": "+10 armor. Hits (not poison) do damage x 100 / (100 + armor).",
+						"costs": [
+							1000,
+							2000,
+							3000,
+							4000,
+							5000
+						],
+						"grow": "add",
+						"id": "armor",
+						"max": 0,
+						"name": "Armor",
+						"step": 1000
+					},
+					{
+						"at1": "Heal 1 per hit",
+						"at10": "Heal 10 per hit",
+						"base": 100,
+						"blurb": "+1 HP back each time an attack hits. The first level unlocks it.",
+						"costs": [
+							100,
+							150,
+							225,
+							338,
+							506
+						],
+						"grow": "mul",
+						"id": "steal",
+						"max": 0,
+						"name": "HP Steal",
+						"step": 1.5
+					},
+					{
+						"at1": "10 (poison does 91%)",
+						"at10": "100 (poison does 50%)",
+						"base": 1000,
+						"blurb": "+10. Poison does damage x 100 / (100 + poison resistance).",
+						"costs": [
+							1000,
+							2000,
+							3000,
+							4000,
+							5000
+						],
+						"grow": "add",
+						"id": "poison_res",
+						"max": 0,
+						"name": "Poison Resistance",
+						"step": 1000
+					}
+				]
+			},
+			{
+				"name": "Attack",
+				"upgrades": [
+					{
+						"at1": "20 damage",
+						"at10": "110 damage",
+						"base": 10,
+						"blurb": "+10 damage per hit.",
+						"costs": [
+							10,
+							30,
+							50,
+							70,
+							90
+						],
+						"grow": "add",
+						"id": "damage",
+						"max": 0,
+						"name": "Damage",
+						"step": 20
+					},
+					{
+						"at1": "+5% attack speed",
+						"at10": "+50% attack speed",
+						"base": 100,
+						"blurb": "+5% attacks a second while standing still.",
+						"costs": [
+							100,
+							150,
+							225,
+							338,
+							506
+						],
+						"grow": "mul",
+						"id": "rate",
+						"max": 0,
+						"name": "Fire Rate",
+						"step": 1.5
+					},
+					{
+						"at1": "-5% start delay",
+						"at10": "-50% start delay",
+						"base": 100,
+						"blurb": "-5% on the half-second wait for magic and bombs (down to -90%).",
+						"costs": [
+							100,
+							200,
+							400,
+							800,
+							1600
+						],
+						"grow": "mul",
+						"id": "delay",
+						"max": 18,
+						"name": "Fire Delay",
+						"step": 2
+					},
+					{
+						"at1": "10 a second for 3 s",
+						"at10": "100 a second for 3 s",
+						"base": 10,
+						"blurb": "+10 poison damage a second for 3 seconds after a hit (a new hit restarts it; it doesn't stack). The first level unlocks it.",
+						"costs": [
+							10,
+							25,
+							40,
+							55,
+							70
+						],
+						"grow": "add",
+						"id": "dot",
+						"max": 0,
+						"name": "Poison DOT",
+						"step": 15
+					},
+					{
+						"at1": "+0.1 tiles",
+						"at10": "+1.0 tiles",
+						"base": 10000,
+						"blurb": "+0.1 tiles on bomb blasts and sword swings.",
+						"costs": [
+							10000,
+							40000,
+							160000,
+							640000,
+							2560000
+						],
+						"grow": "mul",
+						"id": "aoe",
+						"max": 0,
+						"name": "AOE Range",
+						"step": 4
+					},
+					{
+						"at1": "2 per attack",
+						"at10": "11 per attack",
+						"base": 10000,
+						"blurb": "+1 arrow, bolt, bomb or sword swing per attack.",
+						"costs": [
+							10000,
+							100000,
+							1000000,
+							10000000,
+							100000000
+						],
+						"grow": "mul",
+						"id": "projectiles",
+						"max": 0,
+						"name": "Projectiles",
+						"step": 10
+					}
+				]
+			},
+			{
+				"name": "Exploring",
+				"upgrades": [
+					{
+						"at1": "5%",
+						"at10": "50%",
+						"base": 100,
+						"blurb": "+5%. Rooms you haven't entered glow with what they might be; at 100% it's certain.",
+						"costs": [
+							100,
+							150,
+							225,
+							338,
+							506
+						],
+						"grow": "mul",
+						"id": "sight",
+						"max": 20,
+						"name": "Sight",
+						"step": 1.5
+					}
+				]
+			}
+		],
+		"heal_price_pct": 5.0,
+		"heal_step_pct": 10.0,
+		"link_pct": 70.0,
+		"name": "Dangerous Corridors",
+		"odds": [
+			{
+				"pct": 70,
+				"type": "fight"
+			},
+			{
+				"pct": 15,
+				"type": "elite"
+			},
+			{
+				"pct": 10,
+				"type": "market"
+			},
+			{
+				"pct": 5,
+				"type": "sanctuary"
+			}
+		],
+		"potions": [
+			{
+				"name": "Double Attack",
+				"pct": 50.0,
+				"text": "Every attack happens again 0.1 seconds later. This floor only."
+			},
+			{
+				"name": "Swiftness",
+				"pct": 20.0,
+				"text": "Move 50% faster. This floor only."
+			},
+			{
+				"name": "Stoneskin",
+				"pct": 40.0,
+				"text": "Take 30% less damage. This floor only."
+			}
+		],
+		"spike": 10,
+		"sword_reach": 1.6,
+		"weapons": [
+			{
+				"every": 0.5,
+				"id": "bow",
+				"name": "Bow",
+				"text": "Straight arrows at the nearest enemy you can see.",
+				"windup": 0.0
+			},
+			{
+				"every": 1.0,
+				"id": "magic",
+				"name": "Magic",
+				"text": "Half a second to start, half the bow's speed; bolts chase their target.",
+				"windup": 0.5
+			},
+			{
+				"every": 1.0,
+				"id": "bombs",
+				"name": "Bombs",
+				"text": "Half a second to start, half the bow's speed; thrown over walls, hit everything where they land.",
+				"windup": 0.5
+			},
+			{
+				"every": 0.5,
+				"id": "sword",
+				"name": "Sword",
+				"text": "Hits every enemy close around you.",
+				"windup": 0.0
+			}
+		]
+	},
+	"dust": {
+		"all_games": 2000,
+		"per_game": 500
+	},
+	"games": [
+		{
+			"blurb": "A classic minesweeper-style logic puzzle. Every board can be solved by logic - no guessing.",
+			"category": "short",
+			"id": "minesweeper",
+			"name": "Dust Sweeper"
+		},
+		{
+			"blurb": "Steer your dustball and dodge the others for as long as you can.",
+			"category": "short",
+			"id": "dodge",
+			"name": "Dust Dodge"
+		},
+		{
+			"blurb": "Find your way through the hedges to the golden gate. Dust gems hide in some dead ends.",
+			"category": "short",
+			"id": "maze",
+			"name": "Hedge Maze"
+		},
+		{
+			"blurb": "Run and jump across sliding blocks - and hold on when gravity turns.",
+			"category": "short",
+			"id": "runner",
+			"name": "Gravity Gallery"
+		},
+		{
+			"blurb": "Sort the dustballs into their baskets in the dwarfs' cottage.",
+			"category": "short",
+			"id": "sort",
+			"name": "Dust Sort"
+		},
+		{
+			"blurb": "Keep the dustballs dancing: tap the beat of the palace band's song.",
+			"category": "short",
+			"id": "rhythm",
+			"name": "Dust Beat"
+		},
+		{
+			"blurb": "Slip past the guards in the shadows and find the way out.",
+			"category": "short",
+			"id": "sneak",
+			"name": "Palace Infiltration"
+		},
+		{
+			"blurb": "Build a business empire from a limeade stand. Hire managers to keep it running while you're away.",
+			"category": "regular",
+			"id": "capitalist",
+			"name": "Incremental Manager"
+		},
+		{
+			"blurb": "100 floors of dark rooms, monsters and gold. Stand still to shoot, move to dodge, and know when to leave.",
+			"category": "regular",
+			"id": "corridors",
+			"name": "Dangerous Corridors"
+		}
+	],
+	"incremental": {
+		"afk_ad_hours": 2.0,
+		"afk_max_hours": 6.0,
+		"blurb": "Build a business empire from a limeade stand. Hire managers to keep it running while you're away.",
+		"boost_ad_minutes": 30.0,
+		"boost_max_hours": 8.0,
+		"dust_every": 10,
+		"dust_max_level": 200,
+		"dynasty_all_pct": 25.0,
+		"dynasty_empty_pct": 100.0,
+		"jobs": [
+			{
+				"base": 1.0,
+				"crew": "Lemonade Stand",
+				"id": "limeade",
+				"left_time": 2.0,
+				"level_10": 200.0,
+				"level_100": 20000.0,
+				"manager": 100.0,
+				"name": "Limeade Stand",
+				"resource": "Limes",
+				"right_time": 8.0,
+				"time": 0.5,
+				"unlock": 0.0
+			},
+			{
+				"base": 100.0,
+				"crew": "Cold Storages",
+				"id": "fries",
+				"left_time": 4.0,
+				"level_10": 200000.0,
+				"level_100": 20000000.0,
+				"manager": 100000.0,
+				"name": "French Fries",
+				"resource": "Potatoes",
+				"right_time": 16.0,
+				"time": 1.0,
+				"unlock": 1000.0
+			},
+			{
+				"base": 100000.0,
+				"crew": "Car Wash",
+				"id": "repair",
+				"left_time": 8.0,
+				"level_10": 200000000.0,
+				"level_100": 20000000000.0,
+				"manager": 100000000.0,
+				"name": "Car Repair",
+				"resource": "Mechanics",
+				"right_time": 32.0,
+				"time": 2.0,
+				"unlock": 1000000.0
+			},
+			{
+				"base": 100000000.0,
+				"crew": "Clearcuts",
+				"id": "golf",
+				"left_time": 16.0,
+				"level_10": 200000000000.0,
+				"level_100": 20000000000000.0,
+				"manager": 100000000000.0,
+				"name": "Golf Course",
+				"resource": "Land",
+				"right_time": 64.0,
+				"time": 4.0,
+				"unlock": 1000000000.0
+			},
+			{
+				"base": 100000000000.0,
+				"crew": "Donut Shop",
+				"id": "sprinkles",
+				"left_time": 32.0,
+				"level_10": 200000000000000.0,
+				"level_100": 20000000000000000.0,
+				"manager": 100000000000000.0,
+				"name": "Sprinkle Shop",
+				"resource": "Sugar",
+				"right_time": 128.0,
+				"time": 8.0,
+				"unlock": 1000000000000.0
+			},
+			{
+				"base": 100000000000000.0,
+				"crew": "Deep Bores",
+				"id": "mining",
+				"left_time": 64.0,
+				"level_10": 200000000000000000.0,
+				"level_100": 20000000000000000000.0,
+				"manager": 100000000000000000.0,
+				"name": "Mines",
+				"resource": "Miners",
+				"right_time": 256.0,
+				"time": 16.0,
+				"unlock": 1000000000000000.0
+			},
+			{
+				"base": 100000000000000000.0,
+				"crew": "Trophies",
+				"id": "hockey",
+				"left_time": 128.0,
+				"level_10": 200000000000000000000.0,
+				"level_100": 20000000000000000000000.0,
+				"manager": 100000000000000000000.0,
+				"name": "Hockey Team",
+				"resource": "Fans",
+				"right_time": 512.0,
+				"time": 32.0,
+				"unlock": 1000000000000000000.0
+			},
+			{
+				"base": 100000000000000000000.0,
+				"crew": "Cyborgs",
+				"id": "tanks",
+				"left_time": 256.0,
+				"level_10": 199999999999999983222784.0,
+				"level_100": 20000000000000001811939328.0,
+				"manager": 99999999999999991611392.0,
+				"name": "Tanks",
+				"resource": "Soldiers",
+				"right_time": 1024.0,
+				"time": 64.0,
+				"unlock": 1000000000000000000000.0
+			},
+			{
+				"base": 99999999999999991611392.0,
+				"crew": "Loans",
+				"id": "bank",
+				"left_time": 512.0,
+				"level_10": 200000000000000009529458688.0,
+				"level_100": 19999999999999999166239473664.0,
+				"manager": 100000000000000004764729344.0,
+				"name": "Bank",
+				"resource": "Tellers",
+				"right_time": 2048.0,
+				"time": 128.0,
+				"unlock": 999999999999999983222784.0
+			}
+		],
+		"left_manager_bars": 100,
+		"left_step_pct": 1.0,
+		"left_time_mult": 4.0,
+		"left_unlock": 100,
+		"level_cost_mult": 2.0,
+		"level_cost_power": 2.0,
+		"manager_mult": 100.0,
+		"name": "Incremental Manager",
+		"offline_hours": 2.0,
+		"prize_steps": 3,
+		"retire_after_job": 2,
+		"retire_step_pct": 0.1,
+		"right_manager_levels": 300,
+		"right_time_mult": 16.0,
+		"right_unlock": 200
+	}
+}
