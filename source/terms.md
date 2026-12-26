@@ -2,7 +2,7 @@
 
 Effective date: to be set at launch
 
-These Terms of Service (the "Terms") are an agreement between you and Idea Consolidation LLC ("we", "us") about your use of the Palace of 80% app, its website and related services (together, the "Service"). Please read them carefully. They include rules about how real-money earnings work, when we can change rates, and how disputes are resolved.
+These Terms of Service (the "Terms") are an agreement between you and Game Consolidation LLC ("we", "us") about your use of the Palace of 80% app, its website and related services (together, the "Service"). Please read them carefully. They include rules about how real-money earnings work, when we can change rates, and how disputes are resolved.
 
 ## 1. Accepting these Terms
 

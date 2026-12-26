@@ -43,7 +43,7 @@ def page(title, body, current, desc, home=False, path=""):
 <main>
 {body}
 </main>
-<footer>&copy; 2026 Idea Consolidation LLC &middot; Oakland County, Michigan &middot;
+<footer>&copy; 2026 Game Consolidation LLC &middot; Oakland County, Michigan &middot;
 <a href="mailto:palaceof80@gmail.com">palaceof80@gmail.com</a></footer>
 </body>
 </html>

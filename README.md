@@ -1,6 +1,6 @@
 # palaceof80.com
 
-Website for Palace of 80% (Idea Consolidation LLC): home, the game guides
+Website for Palace of 80% (Game Consolidation LLC): home, the game guides
 (Games, Incremental Manager, Dangerous Corridors), Terms of Service, Privacy
 Policy, Support and the invite page. Hosted on GitHub Pages at
 https://palaceof80.com (the `CNAME` file); the old palaceof80.github.io

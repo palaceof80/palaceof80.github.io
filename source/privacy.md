@@ -4,7 +4,7 @@ Effective date: to be set at launch
 
 ## 1. Who we are and what this covers
 
-This Privacy Policy explains how Idea Consolidation LLC ("we", "us"), a Michigan company, collects, uses and shares information when you use the Palace of 80% app and related services (the "Service"). It forms part of our [Terms of Service](terms.html). If you have questions, contact us at palaceof80@gmail.com.
+This Privacy Policy explains how Game Consolidation LLC ("we", "us"), a Michigan company, collects, uses and shares information when you use the Palace of 80% app and related services (the "Service"). It forms part of our [Terms of Service](terms.html). If you have questions, contact us at palaceof80@gmail.com.
 
 The Service is only for people aged 18 or older. We ask for your date of birth when you first open the app and do not let anyone under 18 use it.
 
@@ -46,7 +46,7 @@ We share information only with the following, and only as needed:
 - **Tremendous:** your payout email and withdrawal amounts, so it can deliver your rewards. Tremendous handles your payment account and tax details under its own privacy policy.
 - **Service providers:** companies that host our server and data (currently Supabase, in the United States), send email, and support the app. They may use the information only to provide their services to us.
 - **Legal and safety:** when the law requires it, to respond to lawful requests, to enforce our Terms, or to protect players, the public or us from fraud or harm.
-- **Business transfers:** if the Service or Idea Consolidation LLC is sold, merged or reorganized, your information may transfer to the new owner under this Policy.
+- **Business transfers:** if the Service or Game Consolidation LLC is sold, merged or reorganized, your information may transfer to the new owner under this Policy.
 
 **We do not sell your personal information for money.** Some state laws treat letting ad partners use data for personalized ads as "selling" or "sharing"; Section 5 explains how to opt out.
 
@@ -90,5 +90,5 @@ We may update this Policy. We will post the new version with its effective date 
 
 ## 10. Contact
 
-Idea Consolidation LLC, Oakland County, Michigan<br>
+Game Consolidation LLC, Oakland County, Michigan<br>
 Email: palaceof80@gmail.com
