@@ -223,6 +223,42 @@
 						"step": 20
 					},
 					{
+						"at1": "1% chance to crit",
+						"at10": "10% chance to crit",
+						"base": 20,
+						"blurb": "+1% chance that a hit is a critical hit (up to 90%). Poison never crits.",
+						"costs": [
+							20,
+							22,
+							24,
+							27,
+							29
+						],
+						"grow": "mul",
+						"id": "crit_rate",
+						"max": 90,
+						"name": "Crit Rate",
+						"step": 1.1
+					},
+					{
+						"at1": "Crits do +105% (x2.05)",
+						"at10": "Crits do +150% (x2.5)",
+						"base": 200,
+						"blurb": "+5% damage on critical hits. Crits start at +100% (double damage).",
+						"costs": [
+							200,
+							400,
+							600,
+							800,
+							1000
+						],
+						"grow": "add",
+						"id": "crit_dmg",
+						"max": 0,
+						"name": "Crit Damage",
+						"step": 200
+					},
+					{
 						"at1": "+5% attack speed",
 						"at10": "+50% attack speed",
 						"base": 100,
