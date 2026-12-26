@@ -20,7 +20,7 @@ We may update these Terms from time to time. We will post the new version in the
 
 - **One account per person.** Each person may hold only one account. Accounts may not be shared, sold, transferred or traded.
 - **Accurate information.** You agree to give accurate information and keep it up to date, including any details needed to send you a payout.
-- **Security.** You are responsible for keeping your login details safe and for activity on your account. Tell us promptly at palaceof80@gmail.com if you think your account has been used without permission.
+- **Security.** You are responsible for keeping your login details safe and for activity on your account. Tell us promptly at owner@palaceof80.com if you think your account has been used without permission.
 - **Verification.** We may ask you to verify your identity, age, location or payout details before a payout, or at any time we suspect a breach of these Terms. We may hold a payout until verification is complete.
 - **Closing your account.** You may stop using the Service and ask us to close your account at any time. Section 11 explains what happens to unpaid earnings.
 
@@ -96,7 +96,7 @@ The player pool is shared, so cheating takes money from every other player. You 
 3. **Fake or manipulate ads.** No ad blockers that interfere with reward ads, no muting, hiding, covering or skipping ads by technical means, no fake clicks or views, and no tricks that make an ad report as watched when it was not.
 4. **Fake your device or location.** No VPNs, proxies, location spoofing, rooted or jailbroken devices used to get around limits, or device-ID resets used to look like a new player.
 5. **Hack or tamper with the Service.** No modified clients, memory or save editing, speed hacks, packet tampering, reverse engineering, or attempts to access our servers or other players' data.
-6. **Exploit bugs.** If you find a bug that gives you extra dust, points or earnings, report it to palaceof80@gmail.com instead of using it.
+6. **Exploit bugs.** If you find a bug that gives you extra dust, points or earnings, report it to owner@palaceof80.com instead of using it.
 7. **Trade accounts or items.** No buying, selling or trading accounts, Virtual Items or earnings, or offering services to do so.
 8. **Collude or game the pool.** No coordinated schemes, referral abuse or click rings meant to inflate any player's share.
 9. **Break the law or harm others.** No fraud or money laundering, and no harassing other people or our staff.
@@ -123,7 +123,7 @@ We decide on the evidence available to us, and will act in proportion to what we
 
 ## 12. Questions and appeals
 
-If you think we made a mistake, for example an enforcement action or a payout amount, contact us at palaceof80@gmail.com within 30 days. We will review it and reply within a reasonable time. This does not limit your rights under Section 17.
+If you think we made a mistake, for example an enforcement action or a payout amount, contact us at owner@palaceof80.com within 30 days. We will review it and reply within a reasonable time. This does not limit your rights under Section 17.
 
 ## 13. License to use the Service
 
@@ -141,17 +141,17 @@ Our [Privacy Policy](privacy.html) explains what information we and our advertis
 
 ## 16. Copyright complaints
 
-If you believe something in the Service infringes your copyright, send a notice to palaceof80@gmail.com that identifies the work, where it appears in the Service, your contact details, and a statement that you have a good-faith belief the use is not authorized.
+If you believe something in the Service infringes your copyright, send a notice to owner@palaceof80.com that identifies the work, where it appears in the Service, your contact details, and a statement that you have a good-faith belief the use is not authorized.
 
 ## 17. Disputes
 
-**Talk to us first.** Before starting any formal claim, you agree to email palaceof80@gmail.com with a description of the problem and the email address on your account, and to try in good faith to resolve it with us for 60 days. Deadlines for bringing claims pause during that time.
+**Talk to us first.** Before starting any formal claim, you agree to email owner@palaceof80.com with a description of the problem and the email address on your account, and to try in good faith to resolve it with us for 60 days. Deadlines for bringing claims pause during that time.
 
 **Arbitration.** If we cannot resolve a dispute informally, it will be settled by binding individual arbitration under the Federal Arbitration Act, rather than in court, except that either side may bring a claim in small-claims court, and either side may go to court over infringement of intellectual property. Arbitration means a neutral arbitrator decides instead of a judge or jury, and both sides give up a jury trial. [Arbitration provider and rules to be confirmed.]
 
 **No class actions.** You and we may bring claims only on an individual basis, not as a plaintiff or class member in any class, collective or representative proceeding.
 
-**Opting out.** You may opt out of arbitration and the class-action waiver by emailing palaceof80@gmail.com within 30 days of first accepting these Terms, with the subject line "Arbitration opt-out" and the email address on your account. We will give 30 days' notice before any material change to this section, and a change will not apply to a claim already filed.
+**Opting out.** You may opt out of arbitration and the class-action waiver by emailing owner@palaceof80.com within 30 days of first accepting these Terms, with the subject line "Arbitration opt-out" and the email address on your account. We will give 30 days' notice before any material change to this section, and a change will not apply to a claim already filed.
 
 **Where.** Any dispute that is not arbitrated will be heard in the state or federal courts in Oakland County, Michigan.
 
@@ -178,4 +178,4 @@ You agree to cover our reasonable losses and costs, including legal fees, from a
 
 ## 22. Contact
 
-Questions about these Terms: palaceof80@gmail.com.
+Questions about these Terms: owner@palaceof80.com.

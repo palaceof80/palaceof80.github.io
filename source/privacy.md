@@ -4,7 +4,7 @@ Effective date: to be set at launch
 
 ## 1. Who we are and what this covers
 
-This Privacy Policy explains how Game Consolidation LLC ("we", "us"), a Michigan company, collects, uses and shares information when you use the Palace of 80% app and related services (the "Service"). It forms part of our [Terms of Service](terms.html). If you have questions, contact us at palaceof80@gmail.com.
+This Privacy Policy explains how Game Consolidation LLC ("we", "us"), a Michigan company, collects, uses and shares information when you use the Palace of 80% app and related services (the "Service"). It forms part of our [Terms of Service](terms.html). If you have questions, contact us at owner@palaceof80.com.
 
 The Service is only for people aged 18 or older. We ask for your date of birth when you first open the app and do not let anyone under 18 use it.
 
@@ -68,17 +68,17 @@ We share information only with the following, and only as needed:
 ## 6. Your rights and choices
 
 - **Delete your account** at any time in the app: More > Account and legal > Delete account. This deletes your account and game data from your phone and our server. Records we must keep by law, and fraud-check reports (Section 5), are kept as described there.
-- **See or correct your information:** your name and game data are shown in the app. For a copy of what we hold, or to correct it, email palaceof80@gmail.com.
+- **See or correct your information:** your name and game data are shown in the app. For a copy of what we hold, or to correct it, email owner@palaceof80.com.
 - **Stop personalized ads:** see Section 5.
 - **Emails:** we send only account and legal notices, which you cannot opt out of while you have an account.
 
-**US state privacy rights.** Residents of California, Colorado, Connecticut, Virginia and other states with consumer privacy laws may have rights to know what personal information we collect and how we use and share it; to get a copy; to correct or delete it; and to opt out of its "sale" or "sharing" for targeted advertising. To use these rights, email palaceof80@gmail.com with the subject "Privacy request" and the email or player name linked to your account. We may ask for details to confirm the request is yours, and will reply within the time the law sets (usually 45 days). You may use an authorized agent, and we will not treat you differently for using your rights. If we turn down a request, you can appeal by replying to our answer.
+**US state privacy rights.** Residents of California, Colorado, Connecticut, Virginia and other states with consumer privacy laws may have rights to know what personal information we collect and how we use and share it; to get a copy; to correct or delete it; and to opt out of its "sale" or "sharing" for targeted advertising. To use these rights, email owner@palaceof80.com with the subject "Privacy request" and the email or player name linked to your account. We may ask for details to confirm the request is yours, and will reply within the time the law sets (usually 45 days). You may use an authorized agent, and we will not treat you differently for using your rights. If we turn down a request, you can appeal by replying to our answer.
 
 **Sensitive information.** We do not collect sensitive personal information such as government ID numbers, financial account numbers (Tremendous holds those), precise location or health data.
 
 ## 7. Children
 
-The Service is not meant for anyone under 18, and the age check at sign-up blocks them. We do not knowingly collect information from children. If you believe a child has used the Service, email palaceof80@gmail.com and we will look into it. We may ask the account holder to confirm their age. If we find that an account belongs to someone under 18, we will close it and delete its information. Knowingly false reports break our Terms.
+The Service is not meant for anyone under 18, and the age check at sign-up blocks them. We do not knowingly collect information from children. If you believe a child has used the Service, email owner@palaceof80.com and we will look into it. We may ask the account holder to confirm their age. If we find that an account belongs to someone under 18, we will close it and delete its information. Knowingly false reports break our Terms.
 
 ## 8. Where your information is processed
 
@@ -91,4 +91,4 @@ We may update this Policy. We will post the new version with its effective date 
 ## 10. Contact
 
 Game Consolidation LLC, Oakland County, Michigan<br>
-Email: palaceof80@gmail.com
+Email: owner@palaceof80.com
