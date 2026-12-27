@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Request a review | Palace of 80%</title>
+<meta name="description" content="Ask Palace of 80% to review an action on your account, such as a frozen account or removed earnings.">
+<link rel="canonical" href="https://palaceof80.com/review.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="doc">
+<header><a class="brand" href="index.html"><span class="mark">80%</span> Palace of 80%</a>
+<nav><a href="index.html">Home</a><a href="games.html">Games</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a></nav></header>
+<main>
+<section class="review">
+  <h1>Request a review</h1>
+  <p class="lead">If we froze, closed or deleted your account, removed dust, palace sections or earnings, or you think a payout amount is wrong, tell us what happened. A person will look at it and reply by email, usually within 30 days. See <a href="terms.html">Terms of Service</a>, Sections 10 and 12.</p>
+  <form id="review" novalidate>
+    <label><span>Your name <span class="opt">(optional)</span></span>
+      <input name="name" maxlength="100" autocomplete="name"></label>
+    <label>Email we can reply to
+      <input name="contact_email" type="email" maxlength="200" required autocomplete="email"></label>
+    <label>Email address or player name on your account
+      <input name="account" maxlength="200" required></label>
+    <label>What happened
+      <select name="action" required>
+        <option value="frozen">My account was frozen</option>
+        <option value="items">Dust or palace sections were removed</option>
+        <option value="earnings">Earnings were removed or held</option>
+        <option value="closed">My account was closed or suspended</option>
+        <option value="deleted">My account was deleted</option>
+        <option value="payout">A payout amount looks wrong</option>
+        <option value="other">Something else</option>
+      </select></label>
+    <label><span>When it happened <span class="opt">(optional, roughly)</span></span>
+      <input name="when" maxlength="100" placeholder="e.g. December 20, 2026"></label>
+    <label>Tell us what happened, and why you think it was a mistake
+      <textarea name="details" rows="8" maxlength="5000" required></textarea></label>
+    <label class="hp" aria-hidden="true">Leave this empty <input name="website" tabindex="-1" autocomplete="off"></label>
+    <label class="check"><input type="checkbox" name="agree" required> The information I've given is true, and I understand you may ask me for more to check it.</label>
+    <div class="cf-turnstile" data-sitekey="0x4AAAAAAHEsvJuvl2qGixO6" data-theme="dark"></div>
+    <button type="submit" class="send" id="send">Send review request</button>
+    <p class="msg" id="msg" role="status"></p>
+  </form>
+  <p class="fine">Requests should be sent within 30 days of when we told you about the action. You can also email <a href="mailto:owner@palaceof80.com?subject=Review%20request">owner@palaceof80.com</a> with the subject "Review request". What you send is used only to handle your request (<a href="privacy.html">Privacy Policy</a>).</p>
+</section>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+<script>
+(function () {
+  var ENDPOINT = "https://review-form.palaceof80.workers.dev";
+  var form = document.getElementById("review"), msg = document.getElementById("msg"), send = document.getElementById("send");
+  function say(text, ok) { msg.textContent = text; msg.className = "msg " + (ok ? "ok" : "bad"); }
+  form.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var f = form.elements;
+    var data = {
+      name: f.name.value, contact_email: f.contact_email.value.trim(), account: f.account.value.trim(),
+      action: f.action.value, when: f.when.value, details: f.details.value, website: f.website.value,
+      agree: f.agree.checked, turnstile: (f["cf-turnstile-response"] || {}).value || ""
+    };
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.contact_email)) return say("Please enter an email address we can reply to.");
+    if (!data.account) return say("Please enter the email address or player name on your account.");
+    if (data.details.trim().length < 10) return say("Please tell us a little about what happened.");
+    if (!data.agree) return say("Please tick the box to confirm the information is true.");
+    if (!data.turnstile) return say("Please wait for the robot check to finish, then try again.");
+    send.disabled = true; say("Sending...", true);
+    fetch(ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(data) })
+      .then(function (r) { return r.json(); })
+      .then(function (res) {
+        if (res.ok) {
+          form.reset();
+          say("Thanks, we've got your request" + (res.ref ? " (reference " + res.ref + ")" : "") + ". We'll reply by email, usually within 30 days.", true);
+        } else {
+          say(res.error || "Something went wrong. Please try again.");
+        }
+      })
+      .catch(function () { say("We couldn't send your request just now. Please try again, or email owner@palaceof80.com."); })
+      .finally(function () { send.disabled = false; if (window.turnstile) turnstile.reset(); });
+  });
+})();
+</script>
+
+</main>
+<footer>&copy; 2026 Game Consolidation LLC &middot; Oakland County, Michigan &middot;
+<a href="mailto:owner@palaceof80.com">owner@palaceof80.com</a></footer>
+</body>
+</html>

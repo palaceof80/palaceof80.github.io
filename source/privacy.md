@@ -61,13 +61,15 @@ We share information only with the following, and only as needed:
 | Account, profile and game activity | While your account is open; deleted when you delete your account or it is closed for inactivity |
 | Payout and earnings records | 7 years after the payout, for tax and accounting law |
 | Device and fraud-check reports | Up to [3] years, including after an account is deleted, so a device banned for cheating can be recognized if it signs up again |
-| Messages to us | As long as needed to answer them and keep a record |
+| Messages to us, including review requests | As long as needed to answer them and keep a record |
+| Enforcement records (what action we took on an account, and why) | Up to [3] years after the action, including after the account is deleted, so we can answer a review or dispute and recognize repeat cheating |
 
 **Security.** Your data is stored on servers that the app can reach only through checked functions, with access limited to what each request needs. Payment and tax details stay with Tremendous and never reach our systems. No system is perfectly secure; if a breach affects you, we will tell you as the law requires.
 
 ## 6. Your rights and choices
 
-- **Delete your account** at any time in the app: More > Account and legal > Delete account. This deletes your account and game data from your phone and our server. Records we must keep by law, and fraud-check reports (Section 5), are kept as described there.
+- **Delete your account** at any time in the app: More > Account and legal > Delete account. This deletes your account and game data from your phone and our server. Records we must keep by law, and fraud-check reports (Section 5), are kept as described there. We may also delete an account that breaks our Terms (Terms, Section 10); the same records are kept.
+- **Ask for a review** of an action we took on your account, using the form at [palaceof80.com/review](review.html) (Terms, Section 12). The form sends us your name, email, the email or player name on your account, and what you write; we use it only to handle your request.
 - **See or correct your information:** your name and game data are shown in the app. For a copy of what we hold, or to correct it, email owner@palaceof80.com.
 - **Stop personalized ads:** see Section 5.
 - **Emails:** we send only account and legal notices, which you cannot opt out of while you have an account.

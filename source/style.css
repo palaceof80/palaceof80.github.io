@@ -136,3 +136,25 @@ table.jobs td, table.enemies td, table.deep td { font-variant-numeric: tabular-n
   .shot.right { float: none; width: 70%; margin: 0 auto 14px; }
   .shotrow { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* Review request form */
+.review form { display: grid; gap: 16px; margin: 22px 0; padding: 20px; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; }
+.review label { display: grid; gap: 6px; font: 15px system-ui, sans-serif; color: var(--text); }
+.review .opt { color: var(--muted); }
+.review input, .review select, .review textarea {
+  font: 16px system-ui, sans-serif; color: var(--text); background: #0d0b07;
+  border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; width: 100%;
+}
+.review input:focus, .review select:focus, .review textarea:focus { outline: 2px solid var(--gold); border-color: var(--gold); }
+.review .check { display: flex; gap: 10px; align-items: flex-start; }
+.review .check input { width: auto; margin-top: 4px; }
+.review .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.review .send {
+  justify-self: start; font: bold 16px system-ui, sans-serif; color: #1a1407; cursor: pointer;
+  padding: 12px 22px; border: 0; border-radius: 10px; background: linear-gradient(#f6d77a, #c39431);
+  box-shadow: inset 0 -2px 0 #7a5714;
+}
+.review .send:disabled { opacity: .6; cursor: wait; }
+.review .msg { margin: 0; font: 15px system-ui, sans-serif; min-height: 1.4em; }
+.review .msg.ok { color: #9ad18b; }
+.review .msg.bad { color: #f0a08a; }

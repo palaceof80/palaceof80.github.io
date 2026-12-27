@@ -22,7 +22,7 @@ We may update these Terms from time to time. We will post the new version in the
 - **Accurate information.** You agree to give accurate information and keep it up to date, including any details needed to send you a payout.
 - **Security.** You are responsible for keeping your login details safe and for activity on your account. Tell us promptly at owner@palaceof80.com if you think your account has been used without permission.
 - **Verification.** We may ask you to verify your identity, age, location or payout details before a payout, or at any time we suspect a breach of these Terms. We may hold a payout until verification is complete.
-- **Closing your account.** You may stop using the Service and ask us to close your account at any time. Section 11 explains what happens to unpaid earnings.
+- **Closing your account.** You may stop using the Service and ask us to close your account at any time. Section 11 explains what happens to unpaid earnings. Section 10 explains when we may freeze, close or delete an account.
 
 ## 4. How the Service works
 
@@ -105,15 +105,21 @@ We use automated checks and manual review to detect this conduct. Our advertisin
 
 ## 10. Enforcement
 
-If we reasonably believe you have broken these Terms, especially Section 9, we may do any of the following, with or without notice:
+The player pool is shared, so we take cheating seriously. If we reasonably believe, based on the evidence available to us, that you have broken these Terms (especially Section 9), we may take any of the following actions, alone or together, with or without notice:
 
-- warn you;
-- remove dust, points, sections or other Virtual Items gained through the breach;
-- hold, reduce or cancel pending and unpaid earnings, and return the forfeited amount to the player pool;
-- suspend or permanently close your account and any accounts linked to it, and block your devices from the Service;
-- recover payouts already made that came from the breach, where the law allows.
+- **Warn you.**
+- **Freeze your account** while we look into it: you cannot earn, withdraw, or change your palace until we finish. A freeze usually lasts no more than 30 days, but can last longer when we are waiting on information we need, for example an advertising partner's invalid-traffic report.
+- **Remove Virtual Items**: dust, points, streaks, and some or all of your palace's sections. Where the breach is serious or repeated, this can include items that were not themselves gained through the breach.
+- **Remove earnings**: hold, reduce or cancel pending earnings and your unpaid balance. Forfeited amounts go back to the player pool.
+- **Suspend or close your account**, and any accounts we reasonably believe are linked to it, and block your devices from the Service.
+- **Delete your account** and its game data.
+- **Recover payouts** already made that came from the breach, where the law allows.
 
-We decide on the evidence available to us, and will act in proportion to what we find. Because detection methods must stay private to work, we may not be able to share every detail of why we took action.
+We decide on the evidence available to us, act in proportion to what we find, and do not act on a hunch alone. We will tell you which action we took and the general reason, unless saying more would help someone get around our checks or the law does not allow it. Because detection methods must stay private to work, we may not share every detail.
+
+**Records we keep.** Even after we close or delete an account, we keep the records the law requires (for example payout and tax records) and the information we need to stop a banned player from returning and to answer a review or dispute, as described in our [Privacy Policy](privacy.html).
+
+**If we got it wrong.** If a review (Section 12) finds that an action was a mistake, we will undo it as fully as we can: unfreeze or restore the account, give back the removed Virtual Items, and restore the removed earnings to your balance. If an account was deleted, we will restore what our records allow, or credit the value of the removed earnings to a new account.
 
 ## 11. Closing your account and ending the Service
 
@@ -121,9 +127,16 @@ We decide on the evidence available to us, and will act in proportion to what we
 - **Inactive accounts.** If you have not opened the app for 11 months, we will warn you by email or in the app. If you still have not opened it by 12 months, we may close your account. If the account's final balance is more than $25.00, we will send it to the email address on your account as a Tremendous reward, which you can claim through Tremendous; a final balance of $25.00 or less is forfeited. Opening the app before then keeps your account and balance.
 - **If we end the Service**, we will give at least 30 days' notice, keep sharing revenue for ads already shown, and pay out final balances above the minimum once the revenue is received.
 
-## 12. Questions and appeals
+## 12. Requesting a review
 
-If you think we made a mistake, for example an enforcement action or a payout amount, contact us at owner@palaceof80.com within 30 days. We will review it and reply within a reasonable time. This does not limit your rights under Section 17.
+If we took action on your account under Section 10, or you think we made another mistake (for example in a payout amount), you can ask us to review it:
+
+- **How:** use the review request form at [palaceof80.com/review](review.html), or email owner@palaceof80.com with the subject "Review request". Include the email address on your account and anything that helps explain what happened.
+- **When:** within 30 days of when we told you about the action, or of when you noticed the mistake. If your account has been deleted or you cannot sign in, the form still works.
+- **What happens:** a person (not only an automated check) reviews the request and the evidence, and we reply by email, usually within 30 days. While a review is open we keep any frozen earnings and removed items on record, so they can be restored if we were wrong. We may ask you for more information, such as identity or device details.
+- **The result:** we will tell you whether we upheld, changed or reversed the action. You may ask for one review of each action.
+
+A review does not limit your rights under Section 17.
 
 ## 13. License to use the Service
 

@@ -19,6 +19,10 @@ If you think we made a mistake, email us within 30 days with your player name an
 **I found a bug.**
 Please email us the details. Bugs that give extra dust, points or earnings must be reported, not used.
 
+## Request a review
+
+If we froze, closed or deleted your account, removed dust, palace sections or earnings, or a payout amount looks wrong, use the [review request form](review.html) within 30 days. A person will look at it and reply by email, usually within 30 days (Terms of Service, Sections 10 and 12).
+
 ## Delete your account
 
 In the app, open **More > Account and legal > Delete account** and type DELETE to confirm. This removes your account and game data from your phone and our server. Some records are kept as the [Privacy Policy](privacy.html) describes.

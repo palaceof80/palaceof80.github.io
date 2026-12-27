@@ -75,6 +75,11 @@ invite = (SRC / "invite.html").read_text(encoding="utf-8")
     page("You're invited | Palace of 80%", invite, "", "A friend invited you to Palace of 80%. Enter their invite code for bonus dust.", path="invite.html"),
     encoding="utf-8")
 
+review = (SRC / "review.html").read_text(encoding="utf-8")
+(OUT / "review.html").write_text(
+    page("Request a review | Palace of 80%", review, "", "Ask Palace of 80% to review an action on your account, such as a frozen account or removed earnings.", path="review.html"),
+    encoding="utf-8")
+
 home = (SRC / "home.html").read_text(encoding="utf-8")
 (OUT / "index.html").write_text(
     page("Palace of 80% | Build a palace, share the ad revenue", home, "index.html",
