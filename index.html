@@ -15,7 +15,7 @@
 <main>
 <section class="hero">
   <div class="palace" aria-hidden="true">
-    <svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+    <svg viewBox="0 -14 320 214" xmlns="http://www.w3.org/2000/svg">
       <defs>
         <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
           <stop offset="0" stop-color="#f6d77a"/><stop offset=".55" stop-color="#d4a73a"/><stop offset="1" stop-color="#8a6417"/>
@@ -23,35 +23,43 @@
         <linearGradient id="g2" x1="0" y1="0" x2="1" y2="0">
           <stop offset="0" stop-color="#6b4c12"/><stop offset="1" stop-color="#a77c25"/>
         </linearGradient>
-        <radialGradient id="glow" cx=".5" cy=".7" r=".6">
+        <radialGradient id="glow" cx=".5" cy=".5" r=".5">
           <stop offset="0" stop-color="#d4a73a" stop-opacity=".35"/><stop offset="1" stop-color="#d4a73a" stop-opacity="0"/>
         </radialGradient>
+        <radialGradient id="dome" cx=".38" cy=".3" r=".75">
+          <stop offset="0" stop-color="#fbe49a"/><stop offset=".6" stop-color="#e2b548"/><stop offset="1" stop-color="#9a7020"/>
+        </radialGradient>
       </defs>
-      <ellipse cx="160" cy="160" rx="150" ry="38" fill="url(#glow)"/>
-      <!-- base -->
-      <polygon points="40,170 280,170 296,182 24,182" fill="url(#g2)"/>
-      <rect x="40" y="120" width="240" height="50" fill="url(#g1)"/>
-      <polygon points="280,120 296,128 296,182 280,170" fill="#7a5714"/>
-      <!-- towers -->
-      <rect x="52" y="70" width="40" height="50" fill="url(#g1)"/>
-      <polygon points="92,70 100,74 100,124 92,120" fill="#7a5714"/>
-      <polygon points="48,70 72,40 96,70" fill="#f1cf6b"/><polygon points="72,40 96,70 102,73" fill="#9a7020"/>
-      <rect x="228" y="70" width="40" height="50" fill="url(#g1)"/>
-      <polygon points="268,70 276,74 276,124 268,120" fill="#7a5714"/>
-      <polygon points="224,70 248,40 272,70" fill="#f1cf6b"/><polygon points="248,40 272,70 278,73" fill="#9a7020"/>
-      <!-- center -->
-      <rect x="120" y="60" width="80" height="60" fill="url(#g1)"/>
-      <polygon points="200,60 210,65 210,124 200,120" fill="#7a5714"/>
-      <path d="M116 60 Q160 6 204 60 Z" fill="#f1cf6b"/>
-      <rect x="157" y="4" width="6" height="16" fill="#f6d77a"/>
-      <!-- windows and door -->
+      <ellipse cx="166" cy="178" rx="156" ry="20" fill="url(#glow)"/>
+      <polygon points="26,172 40,164 308,164 294,172" fill="#b8892c"/>
+      <polygon points="294,172 308,164 308,178 294,186" fill="#5a400f"/>
+      <rect x="26" y="172" width="268" height="14" fill="url(#g2)"/>
+      <polygon points="40,124 54,116 294,116 280,124" fill="#f6d77a"/>
+      <polygon points="280,124 294,116 294,164 280,172" fill="#7a5714"/>
+      <rect x="40" y="124" width="240" height="48" fill="url(#g1)"/>
+      <polygon points="54,74 68,66 106,66 92,74" fill="#f6d77a"/>
+      <polygon points="92,74 106,66 106,116 92,124" fill="#7a5714"/>
+      <rect x="54" y="74" width="38" height="50" fill="url(#g1)"/>
+      <polygon points="92,74 106,66 80,38" fill="#9a7020"/>
+      <polygon points="54,74 92,74 80,38" fill="#f1cf6b"/>
+      <polygon points="228,74 242,66 280,66 266,74" fill="#f6d77a"/>
+      <polygon points="266,74 280,66 280,116 266,124" fill="#7a5714"/>
+      <rect x="228" y="74" width="38" height="50" fill="url(#g1)"/>
+      <polygon points="266,74 280,66 254,38" fill="#9a7020"/>
+      <polygon points="228,74 266,74 254,38" fill="#f1cf6b"/>
+      <polygon points="122,62 136,54 212,54 198,62" fill="#f6d77a"/>
+      <polygon points="198,62 212,54 212,116 198,124" fill="#7a5714"/>
+      <rect x="122" y="62" width="76" height="62" fill="url(#g1)"/>
+      <path d="M129 58 A38 40 0 0 1 205 58 Z" fill="url(#dome)"/>
+      <rect x="164.5" y="4" width="5" height="16" fill="#f6d77a"/>
+      <circle cx="167" cy="2" r="4" fill="#f6d77a"/>
       <g fill="#1a1407">
-        <path d="M148 170 v-26 a12 12 0 0 1 24 0 v26z"/>
-        <rect x="64" y="84" width="16" height="22" rx="8"/><rect x="240" y="84" width="16" height="22" rx="8"/>
-        <rect x="134" y="76" width="14" height="22" rx="7"/><rect x="172" y="76" width="14" height="22" rx="7"/>
-        <rect x="64" y="134" width="14" height="20" rx="7"/><rect x="100" y="134" width="14" height="20" rx="7"/>
-        <rect x="206" y="134" width="14" height="20" rx="7"/><rect x="242" y="134" width="14" height="20" rx="7"/>
-      </g>
+  <path d="M148 172 v-26 a12 12 0 0 1 24 0 v26z"/>
+  <rect x="65" y="88" width="16" height="22" rx="8"/><rect x="239" y="88" width="16" height="22" rx="8"/>
+  <rect x="136" y="78" width="14" height="22" rx="7"/><rect x="170" y="78" width="14" height="22" rx="7"/>
+  <rect x="64" y="138" width="14" height="20" rx="7"/><rect x="100" y="138" width="14" height="20" rx="7"/>
+  <rect x="206" y="138" width="14" height="20" rx="7"/><rect x="242" y="138" width="14" height="20" rx="7"/>
+</g>
     </svg>
   </div>
   <h1>Palace of 80%</h1>
