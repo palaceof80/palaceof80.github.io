@@ -494,6 +494,12 @@
 			"name": "Palace Infiltration"
 		},
 		{
+			"blurb": "Send your dustball troops along routes and take every rival's palace.",
+			"category": "short",
+			"id": "takeover",
+			"name": "Palace Takeover"
+		},
+		{
 			"blurb": "Build a business empire from a limeade stand. Hire managers to keep it running while you're away.",
 			"category": "regular",
 			"id": "capitalist",
