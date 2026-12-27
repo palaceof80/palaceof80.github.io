@@ -218,10 +218,10 @@
 						"step": 2
 					},
 					{
-						"at1": "10 a second for 3 s",
-						"at10": "100 a second for 3 s",
+						"at1": "10 every 0.5 s for 1.5 s",
+						"at10": "100 every 0.5 s for 1.5 s",
 						"base": 10,
-						"blurb": "+10 poison damage a second for 3 seconds after a hit (a new hit restarts it; it doesn't stack). The first level unlocks it.",
+						"blurb": "+10 poison damage every 0.5 s for 1.5 seconds after a hit (a new hit restarts it; it doesn't stack). The first level unlocks it.",
 						"costs": [
 							10,
 							25,
