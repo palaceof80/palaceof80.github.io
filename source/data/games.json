@@ -125,83 +125,6 @@
 		},
 		"groups": [
 			{
-				"name": "Survival",
-				"upgrades": [
-					{
-						"at1": "110 max HP",
-						"at10": "200 max HP",
-						"base": 10,
-						"blurb": "+10 max HP.",
-						"costs": [
-							10,
-							20,
-							30,
-							40,
-							50
-						],
-						"grow": "add",
-						"id": "hp",
-						"max": 0,
-						"name": "HP",
-						"step": 10
-					},
-					{
-						"at1": "10 armor (hits do 91%)",
-						"at10": "100 armor (hits do 50%)",
-						"base": 1000,
-						"blurb": "+10 armor. Hits (not poison) do damage x 100 / (100 + armor).",
-						"costs": [
-							1000,
-							2000,
-							3000,
-							4000,
-							5000
-						],
-						"grow": "add",
-						"id": "armor",
-						"max": 0,
-						"name": "Armor",
-						"step": 1000
-					},
-					{
-						"at1": "Heal 1 per hit",
-						"at10": "Heal 10 per hit",
-						"base": 100,
-						"blurb": "+1 HP back each time an attack hits. The first level unlocks it.",
-						"costs": [
-							100,
-							150,
-							225,
-							338,
-							506
-						],
-						"grow": "mul",
-						"id": "steal",
-						"max": 0,
-						"name": "HP Steal",
-						"step": 1.5
-					},
-					{
-						"at1": "10 (poison does 91%)",
-						"at10": "100 (poison does 50%)",
-						"base": 1000,
-						"blurb": "+10. Poison does damage x 100 / (100 + poison resistance).",
-						"costs": [
-							1000,
-							2000,
-							3000,
-							4000,
-							5000
-						],
-						"grow": "add",
-						"id": "poison_res",
-						"max": 0,
-						"name": "Poison Resistance",
-						"step": 1000
-					}
-				]
-			},
-			{
 				"name": "Attack",
 				"upgrades": [
 					{
@@ -347,6 +270,83 @@
 						"max": 0,
 						"name": "Projectiles",
 						"step": 10
+					}
+				]
+			},
+			{
+				"name": "Survival",
+				"upgrades": [
+					{
+						"at1": "110 max HP",
+						"at10": "200 max HP",
+						"base": 10,
+						"blurb": "+10 max HP.",
+						"costs": [
+							10,
+							20,
+							30,
+							40,
+							50
+						],
+						"grow": "add",
+						"id": "hp",
+						"max": 0,
+						"name": "HP",
+						"step": 10
+					},
+					{
+						"at1": "10 armor (hits do 91%)",
+						"at10": "100 armor (hits do 50%)",
+						"base": 1000,
+						"blurb": "+10 armor. Hits (not poison) do damage x 100 / (100 + armor).",
+						"costs": [
+							1000,
+							2000,
+							3000,
+							4000,
+							5000
+						],
+						"grow": "add",
+						"id": "armor",
+						"max": 0,
+						"name": "Armor",
+						"step": 1000
+					},
+					{
+						"at1": "Heal 1 per hit",
+						"at10": "Heal 10 per hit",
+						"base": 100,
+						"blurb": "+1 HP back each time an attack hits. The first level unlocks it.",
+						"costs": [
+							100,
+							150,
+							225,
+							338,
+							506
+						],
+						"grow": "mul",
+						"id": "steal",
+						"max": 0,
+						"name": "HP Steal",
+						"step": 1.5
+					},
+					{
+						"at1": "10 (poison does 91%)",
+						"at10": "100 (poison does 50%)",
+						"base": 1000,
+						"blurb": "+10. Poison does damage x 100 / (100 + poison resistance).",
+						"costs": [
+							1000,
+							2000,
+							3000,
+							4000,
+							5000
+						],
+						"grow": "add",
+						"id": "poison_res",
+						"max": 0,
+						"name": "Poison Resistance",
+						"step": 1000
 					}
 				]
 			},
