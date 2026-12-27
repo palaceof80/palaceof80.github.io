@@ -295,24 +295,6 @@
 						"step": 10
 					},
 					{
-						"at1": "10 armor (hits do 91%)",
-						"at10": "100 armor (hits do 50%)",
-						"base": 1000,
-						"blurb": "+10 armor. Hits (not poison) do damage x 100 / (100 + armor).",
-						"costs": [
-							1000,
-							2000,
-							3000,
-							4000,
-							5000
-						],
-						"grow": "add",
-						"id": "armor",
-						"max": 0,
-						"name": "Armor",
-						"step": 1000
-					},
-					{
 						"at1": "Heal 1 per hit",
 						"at10": "Heal 10 per hit",
 						"base": 100,
@@ -329,6 +311,24 @@
 						"max": 0,
 						"name": "HP Steal",
 						"step": 1.5
+					},
+					{
+						"at1": "10 armor (hits do 91%)",
+						"at10": "100 armor (hits do 50%)",
+						"base": 1000,
+						"blurb": "+10 armor. Hits (not poison) do damage x 100 / (100 + armor).",
+						"costs": [
+							1000,
+							2000,
+							3000,
+							4000,
+							5000
+						],
+						"grow": "add",
+						"id": "armor",
+						"max": 0,
+						"name": "Armor",
+						"step": 1000
 					},
 					{
 						"at1": "10 (poison does 91%)",
@@ -440,8 +440,8 @@
 			{
 				"every": 0.5,
 				"id": "sword",
-				"name": "Sword",
-				"text": "Hits every enemy close around you, and you move 20% faster.",
+				"name": "Sword & Shield",
+				"text": "Hits every enemy close around you, and the shield takes 30% off every hit you take.",
 				"windup": 0.0
 			}
 		]

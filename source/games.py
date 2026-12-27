@@ -179,7 +179,7 @@ Enemies that other enemies bring in (a boss's slimes, a split slime) pay nothing
 
 <h2>Weapons</h2>
 <p>All four weapons are open from the start; pick one at camp before a run. You start with {c['base_hp']} HP and {c['base_damage']} damage.
-Bomb blasts reach {c['bomb_radius']:g} tiles from where they land; the sword reaches {c['sword_reach']:g} tiles around you (both grow with AOE Range).</p>
+Bomb blasts reach {c['bomb_radius']:g} tiles from where they land; the sword &amp; shield reaches {c['sword_reach']:g} tiles around you (both grow with AOE Range).</p>
 {weapons}
 
 <h2>Upgrades</h2>
