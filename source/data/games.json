@@ -424,11 +424,11 @@
 				"windup": 0.0
 			},
 			{
-				"every": 1.0,
+				"every": 0.6,
 				"id": "magic",
 				"name": "Magic",
-				"text": "Half a second to start, half the bow's speed; bolts chase their target.",
-				"windup": 0.5
+				"text": "A fifth of a second to start, then a bolt every 0.6 s; bolts chase their target.",
+				"windup": 0.2
 			},
 			{
 				"every": 1.0,
