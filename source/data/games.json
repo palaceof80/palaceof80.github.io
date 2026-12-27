@@ -441,7 +441,7 @@
 				"every": 0.5,
 				"id": "sword",
 				"name": "Sword",
-				"text": "Hits every enemy close around you.",
+				"text": "Hits every enemy close around you, and you move 20% faster.",
 				"windup": 0.0
 			}
 		]
