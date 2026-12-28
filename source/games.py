@@ -103,7 +103,7 @@ Another adds {m['afk_ad_hours']:g} hours of away time (up to {m['afk_max_hours']
 <ul>
 <li><strong>% branch</strong> (Limes, Potatoes, ...): opens at level {m['left_unlock']}. Its bar takes {m['left_time_mult']:g}&times; as long as the job's own bar; each full bar adds {m['left_step_pct']:g}% to the job's pay.
 Its manager costs {m['left_manager_bars']} bars' worth ({m['left_manager_bars'] * m['left_step_pct']:g}% of the bonus).</li>
-<li><strong>Free-level branch</strong> (Lemonade Stand, Cold Storages, ...): opens at level {m['right_unlock']}. Its bar takes {m['right_time_mult']:g}&times; as long; each full bar adds a free level.
+<li><strong>Free-level branch</strong> (Cashiers, Cooks, ...): opens at level {m['right_unlock']}. Its bar takes {m['right_time_mult']:g}&times; as long; each full bar adds a free level.
 Its manager costs {m['right_manager_levels']} of the job's levels.</li>
 </ul>
 
