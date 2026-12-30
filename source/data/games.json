@@ -83,6 +83,7 @@
 			{
 				"elite_hp": 20,
 				"elite_touch": 40,
+				"from": 1,
 				"hp": 10,
 				"id": "slime",
 				"name": "Slime",
@@ -92,6 +93,7 @@
 			{
 				"elite_hp": 30,
 				"elite_touch": 60,
+				"from": 1,
 				"hp": 10,
 				"id": "bull",
 				"name": "Bull",
@@ -101,20 +103,172 @@
 			{
 				"elite_hp": 30,
 				"elite_touch": 80,
+				"from": 1,
 				"hp": 10,
 				"id": "sword",
 				"name": "Sword goblin",
-				"text": "Sword goblin: walks straight at you and hits hard.",
+				"text": "Walks straight at you and hits hard.",
 				"touch": 60
 			},
 			{
 				"elite_hp": 20,
 				"elite_touch": 40,
+				"from": 1,
 				"hp": 10,
 				"id": "archer",
 				"name": "Archer goblin",
-				"text": "Archer goblin: aims (a red line shows where) and fires an arrow. Elite: three arrows in a cone.",
+				"text": "Aims (a red line shows where) and fires an arrow. Elite: three arrows in a cone.",
 				"touch": 40
+			},
+			{
+				"elite_hp": 30,
+				"elite_touch": 40,
+				"from": 6,
+				"hp": 12,
+				"id": "spitter",
+				"name": "Spitter",
+				"text": "Lobs poison over walls: a red circle shows where it lands a second later. Elite: three circles.",
+				"touch": 30
+			},
+			{
+				"elite_hp": 24,
+				"elite_touch": 60,
+				"from": 11,
+				"hp": 10,
+				"id": "frog",
+				"name": "Frog",
+				"text": "Hops about (over walls too), toward you more often than not. Can't hurt you mid-hop.",
+				"touch": 50
+			},
+			{
+				"elite_hp": 22,
+				"elite_touch": 40,
+				"from": 16,
+				"hp": 10,
+				"id": "blind",
+				"name": "Blind archer",
+				"text": "Wanders like a slime, firing arrows every which way. Elite: three at a time.",
+				"touch": 30
+			},
+			{
+				"elite_hp": 24,
+				"elite_touch": 70,
+				"from": 21,
+				"hp": 10,
+				"id": "gemini",
+				"name": "Gemini",
+				"text": "Come in pairs and chase you. Beat both within 3 seconds of each other, or the first comes back with half its HP.",
+				"touch": 50
+			},
+			{
+				"elite_hp": 28,
+				"elite_touch": 50,
+				"from": 26,
+				"hp": 12,
+				"id": "teleporter",
+				"name": "Teleporter",
+				"text": "Marks you with a \"!\", then a red circle where you stand, and appears there to strike. Keep moving.",
+				"touch": 40
+			},
+			{
+				"elite_hp": 32,
+				"elite_touch": 50,
+				"from": 31,
+				"hp": 14,
+				"id": "whip",
+				"name": "Whip master",
+				"text": "Gets close, then cracks its whip four times along a line in front of it (shown in red), then rests.",
+				"touch": 40
+			},
+			{
+				"elite_hp": 45,
+				"elite_touch": 50,
+				"from": 36,
+				"hp": 20,
+				"id": "spewer",
+				"name": "Spewer",
+				"text": "Slow, but grows a poison cloud around itself. Hard work for a sword.",
+				"touch": 40
+			},
+			{
+				"elite_hp": 40,
+				"elite_touch": 60,
+				"from": 41,
+				"hp": 18,
+				"id": "paladin",
+				"name": "Paladin",
+				"text": "Chases you, and every few seconds heals the enemies around it (not other paladins).",
+				"touch": 40
+			},
+			{
+				"elite_hp": 36,
+				"elite_touch": 40,
+				"from": 46,
+				"hp": 16,
+				"id": "ballista",
+				"name": "Ballista",
+				"text": "Slow and heavy: a wide red lane shows its next bolt, which hits hard. Step out of the lane.",
+				"touch": 30
+			},
+			{
+				"elite_hp": 32,
+				"elite_touch": 80,
+				"from": 51,
+				"hp": 14,
+				"id": "knight",
+				"name": "Knight",
+				"text": "Moves only in L-shaped jumps, like the chess piece, over anything in the way.",
+				"touch": 60
+			},
+			{
+				"elite_hp": 28,
+				"elite_touch": 90,
+				"from": 56,
+				"hp": 12,
+				"id": "ninja",
+				"name": "Ninja",
+				"text": "Only an outline while it sneaks up; it shows itself just before it strikes.",
+				"touch": 70
+			},
+			{
+				"elite_hp": 80,
+				"elite_touch": 30,
+				"from": 61,
+				"hp": 40,
+				"id": "spawner",
+				"name": "Roulette spawner",
+				"text": "A tower that doesn't move but keeps calling in enemies of any kind met so far (they pay no gold).",
+				"touch": 20
+			},
+			{
+				"elite_hp": 18,
+				"elite_touch": 30,
+				"from": 66,
+				"hp": 8,
+				"id": "pawn",
+				"name": "Pawn",
+				"text": "Heads for the door you came in by. Let it get there and it becomes a fast, hard-hitting queen.",
+				"touch": 20
+			},
+			{
+				"elite_hp": 26,
+				"elite_touch": 40,
+				"from": 71,
+				"hp": 12,
+				"id": "cloud",
+				"name": "Cloud",
+				"text": "Weak, but while one is in the room a fog closes in around you. Warnings still show through it.",
+				"touch": 30
+			},
+			{
+				"elite_hp": 90,
+				"elite_touch": 80,
+				"from": 76,
+				"hp": 40,
+				"id": "dragon",
+				"name": "Dragon",
+				"text": "From afar it lobs fireballs (red circles); up close it breathes fire in a cone in front of it.",
+				"touch": 60
 			}
 		],
 		"floors": 100,
@@ -378,6 +532,7 @@
 		"heal_step_pct": 10.0,
 		"link_pct": 70.0,
 		"name": "Dangerous Corridors",
+		"new_share_pct": 70.0,
 		"odds": [
 			{
 				"pct": 70,

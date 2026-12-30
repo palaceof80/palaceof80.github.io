@@ -141,8 +141,8 @@ def corridors(d):
             rows.append([f"<strong>{e(u['name'])}</strong>", e(u["blurb"]), f"{big(u['base'])}, then {grow}{mx}",
                          ", ".join(big(x) for x in u["costs"]) + ", ..."])
         ups += f"<h3>{e(g['name'])}</h3>" + table(["Upgrade", "What it does", "Cost", "First five levels"], rows, "ups")
-    enemies = table(["Enemy", "HP", "Hits for", "Elite HP", "Elite hits for", "How it fights"],
-                    [[f"<strong>{e(k['name'])}</strong>", k["hp"], k["touch"], k["elite_hp"], k["elite_touch"], e(k["text"])] for k in c["enemies"]],
+    enemies = table(["Enemy", "From floor", "HP", "Hits for", "Elite HP", "Elite hits for", "How it fights"],
+                    [[f"<strong>{e(k['name'])}</strong>", k["from"], k["hp"], k["touch"], k["elite_hp"], k["elite_touch"], e(k["text"])] for k in c["enemies"]],
                     "enemies")
     deep = table(["Floor", "Rooms", "Gold phase", "Enemy HP", "Enemy damage", "A slime has"],
                  [[r["floor"], r["rooms"], f"&times;{r['phase']}", f"&times;{r['hp']:.1f}", f"&times;{r['dmg']:.2f}",
@@ -172,7 +172,7 @@ def corridors(d):
 <h2>Gold</h2>
 <ul>
 <li>{gd['normal']} gold for a normal enemy, {gd['elite']} for an elite, {gd['boss']} for a boss, times the floor's <strong>phase</strong>: floors 1&ndash;5 &times;1, 6&ndash;10 &times;2, 11&ndash;15 &times;3, and so on.
-Enemies that other enemies bring in (a boss's slimes, a split slime) pay nothing.</li>
+Enemies that other enemies bring in (a boss's slimes, a split slime, a roulette spawner's calls, a Gemini twin back on its feet) pay nothing.</li>
 <li>Gold you pick up belongs to the run. Take the stairs out and it all goes to your bank. If you die (or quit in the middle), only {c['death_keep_pct']}% of it does.</li>
 <li>Banked gold buys upgrades at camp.</li>
 </ul>
@@ -195,7 +195,9 @@ Bomb blasts reach {c['bomb_radius']:g} tiles from where they land; the sword &am
 <p>Potions last until the end of the floor. A <strong>sanctuary</strong> offers a choice of one: heal half your HP, or open its chest for a free potion.</p>
 
 <h2>Enemies</h2>
-<p>Elites are bigger, with a purple outline. These are floor 1 numbers.</p>
+<p>Elites are bigger, with a purple outline. A new kind of enemy joins every five floors, starting on floor 6 (just after each boss).
+On the floors after it joins, about {c['new_share_pct']:g}% of fights include some of the newest kind. Every earlier kind can still turn up, but the older a kind is, the less often it does.
+Red on the floor always means something is about to land there. HP and damage below are floor 1 numbers (they grow as shown under Deeper floors).</p>
 {enemies}
 
 <h3>Deeper floors</h3>
