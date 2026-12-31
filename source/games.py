@@ -144,6 +144,9 @@ def corridors(d):
     enemies = table(["Enemy", "From floor", "HP", "Hits for", "Elite HP", "Elite hits for", "How it fights"],
                     [[f"<strong>{e(k['name'])}</strong>", k["from"], k["hp"], k["touch"], k["elite_hp"], k["elite_touch"], e(k["text"])] for k in c["enemies"]],
                     "enemies")
+    bosses = table(["Floor", "Boss", "How it fights"],
+                   [[b["floor"], f"<strong>{e(b['name'])}</strong>", e(b["text"])] for b in c["bosses"]],
+                   "bosses")
     deep = table(["Floor", "Rooms", "Gold phase", "Enemy HP", "Enemy damage", "A slime has"],
                  [[r["floor"], r["rooms"], f"&times;{r['phase']}", f"&times;{r['hp']:.1f}", f"&times;{r['dmg']:.2f}",
                    f"{r['normal_hp']:,} HP, hits for {r['normal_touch']:,}"] for r in c["deep"]], "deep")
@@ -200,6 +203,10 @@ Bomb blasts reach {c['bomb_radius']:g} tiles from where they land; the sword &am
 On the floors after they join, about {c['new_share_pct']:g}% of fights include some of the newest pair. Every earlier kind can still turn up, but the older a kind is, the less often it does.
 Red on the floor always means something is about to land there. HP and damage below are floor 1 numbers (they grow as shown under Deeper floors).</p>
 {enemies}
+
+<h3>Bosses</h3>
+<p>Every fifth floor ends with a boss, alone or with helpers, in a room changed for the fight. Each one builds on the enemies from the floors just before it, and most change at half HP (the mark in the middle of the boss's bar).</p>
+{bosses}
 
 <h3>Deeper floors</h3>
 <p>Enemy HP grows with floor<sup>1.2</sup>, and enemy damage by 12% of its floor-1 value every floor.</p>

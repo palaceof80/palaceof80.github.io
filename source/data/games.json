@@ -7,6 +7,108 @@
 		"bomb_radius": 1.5,
 		"boss_hp": 200,
 		"boss_touch": 60,
+		"bosses": [
+			{
+				"floor": 5,
+				"name": "Slime King",
+				"text": "Calls in slimes, faster the fewer are about."
+			},
+			{
+				"floor": 10,
+				"name": "The Fence",
+				"text": "Each hit on you puts some of your run's gold in its bag, and the fuller the bag, the slower it gets. Hit the bag from behind to burst it and get the gold back. At half HP it hides among look-alikes: the real one has a gold glint."
+			},
+			{
+				"floor": 15,
+				"name": "Lodestone",
+				"text": "Pulls you in, then pushes you away (toward the spikes), switching every few seconds. Iron scraps fly out each time it switches."
+			},
+			{
+				"floor": 20,
+				"name": "The Bulwark",
+				"text": "Four shields circle it; hit it through the gaps. Archers on the walls shoot at random. At half HP the shields spin faster and grow."
+			},
+			{
+				"floor": 25,
+				"name": "The Cavalier",
+				"text": "A giant knight: L-shaped jumps, and a shockwave where it lands. Pawns keep marching for your door, and become queens if they get there."
+			},
+			{
+				"floor": 30,
+				"name": "Boom & Bust",
+				"text": "Twin bombers that toss a lit bomb across the room to each other, and at you. Beat both within 5 seconds of each other, or the first gets back up. With one down, the other speeds up."
+			},
+			{
+				"floor": 35,
+				"name": "The Huntsman",
+				"text": "Hides traps all over the floor and charges along a red line. A charge that misses leaves its spear stuck in the floor, in your way."
+			},
+			{
+				"floor": 40,
+				"name": "The Abbot",
+				"text": "Teleports between three totems that heal it and its acolytes: break them first. It throws spreads of holy light. At half HP it marks you with a \"!\" and teleports in to strike."
+			},
+			{
+				"floor": 45,
+				"name": "The Ringmaster",
+				"text": "Red Light, Green Light: while the lamp above it is red, moving gets you whipped. On green it lashes the room in wide arcs. It gets harder to read as it weakens."
+			},
+			{
+				"floor": 50,
+				"name": "The Chess Queen",
+				"text": "On a checkerboard: she slides any distance straight or diagonal (the red line shows where), guarded by a rook and a bishop. At half HP she castles: she swaps with her rook and calls in pawns."
+			},
+			{
+				"floor": 55,
+				"name": "The Bog Mother",
+				"text": "Leeches crawl from her poison pools, and she hits harder for every one latched onto you. Poison rains around you. Clear the pools to stop the leeches."
+			},
+			{
+				"floor": 60,
+				"name": "The Architect",
+				"text": "Rebuilds the room into a maze of bricks as you fight, and fills its corners with poison gas. Knocking a brick down knocks over the ones touching it, so you can blast a way through."
+			},
+			{
+				"floor": 65,
+				"name": "The Siege Paladin",
+				"text": "Heavy armor (half damage), a cannon arm and a healing aura for everything near it. At half HP the armor breaks: it stops healing and moves twice as fast."
+			},
+			{
+				"floor": 70,
+				"name": "The Shade",
+				"text": "The room is dark and it shows only as an outline until it strikes. Light the braziers in the corners (stand next to one) to see. In the second half, shadows join it."
+			},
+			{
+				"floor": 75,
+				"name": "The Toad Chieftain",
+				"text": "A goblin chief on a giant poison toad: every hop leaves a big poison splash, and huts keep sending goblins. Bring it to half HP and the toad falls: the chief fights on foot, faster."
+			},
+			{
+				"floor": 80,
+				"name": "The Siege Tower",
+				"text": "Rolls about leaving burning oil and launches boulders from the top. Break its four wheels to stop it, then hit the crew."
+			},
+			{
+				"floor": 85,
+				"name": "The Fog Wyrm",
+				"text": "Flies above the fog: all you see is its shadow. It dives where you stand, breathes poison, and goes back up. It can only be hit while it's down."
+			},
+			{
+				"floor": 90,
+				"name": "Double or Nothing",
+				"text": "A two-headed giant with a roulette wheel on its chest. Every spin picks two attacks from the bosses before it, one for each head."
+			},
+			{
+				"floor": 95,
+				"name": "The Lich King",
+				"text": "Raises every enemy you've beaten on this floor, and again at half HP. It can't be hurt until its phylactery, hidden in the room, is broken. Ballistas line the walls."
+			},
+			{
+				"floor": 100,
+				"name": "The Last Palace",
+				"text": "A dark dustball with your own weapon and upgrades. Beat it and a great dragon breaks through the ceiling, with meteors falling through the hole. Under a quarter of its HP the floor starts to fall away."
+			}
+		],
 		"death_keep_pct": 10,
 		"deep": [
 			{
