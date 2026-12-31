@@ -131,6 +131,16 @@
 				"touch": 30
 			},
 			{
+				"elite_hp": 18,
+				"elite_touch": 30,
+				"from": 6,
+				"hp": 8,
+				"id": "thief",
+				"name": "Thief",
+				"text": "Runs in, snatches some of this run's gold and makes for a door. Beat it before it gets away to get the gold back.",
+				"touch": 20
+			},
+			{
 				"elite_hp": 24,
 				"elite_touch": 60,
 				"from": 11,
@@ -139,6 +149,16 @@
 				"name": "Frog",
 				"text": "Hops about (over walls too), toward you more often than not. Can't hurt you mid-hop.",
 				"touch": 50
+			},
+			{
+				"elite_hp": 32,
+				"elite_touch": 45,
+				"from": 11,
+				"hp": 14,
+				"id": "magnet",
+				"name": "Magnet",
+				"text": "Slow, but pulls you toward it while it can see you. Keep walking away.",
+				"touch": 35
 			},
 			{
 				"elite_hp": 22,
@@ -151,99 +171,19 @@
 				"touch": 30
 			},
 			{
-				"elite_hp": 24,
-				"elite_touch": 70,
-				"from": 21,
-				"hp": 10,
-				"id": "gemini",
-				"name": "Gemini",
-				"text": "Come in pairs and chase you. Beat both within 3 seconds of each other, or the first comes back with half its HP.",
-				"touch": 50
-			},
-			{
-				"elite_hp": 28,
-				"elite_touch": 50,
-				"from": 26,
-				"hp": 12,
-				"id": "teleporter",
-				"name": "Teleporter",
-				"text": "Marks you with a \"!\", then a red circle where you stand, and appears there to strike. Keep moving.",
-				"touch": 40
-			},
-			{
 				"elite_hp": 32,
-				"elite_touch": 50,
-				"from": 31,
-				"hp": 14,
-				"id": "whip",
-				"name": "Whip master",
-				"text": "Gets close, then cracks its whip four times along a line in front of it (shown in red), then rests.",
-				"touch": 40
-			},
-			{
-				"elite_hp": 45,
-				"elite_touch": 50,
-				"from": 36,
-				"hp": 20,
-				"id": "spewer",
-				"name": "Spewer",
-				"text": "Slow, but grows a poison cloud around itself. Hard work for a sword.",
-				"touch": 40
-			},
-			{
-				"elite_hp": 40,
 				"elite_touch": 60,
-				"from": 41,
-				"hp": 18,
-				"id": "paladin",
-				"name": "Paladin",
-				"text": "Chases you, and every few seconds heals the enemies around it (not other paladins).",
-				"touch": 40
-			},
-			{
-				"elite_hp": 36,
-				"elite_touch": 40,
-				"from": 46,
-				"hp": 16,
-				"id": "ballista",
-				"name": "Ballista",
-				"text": "Slow and heavy: a wide red lane shows its next bolt, which hits hard. Step out of the lane.",
-				"touch": 30
-			},
-			{
-				"elite_hp": 32,
-				"elite_touch": 80,
-				"from": 51,
+				"from": 16,
 				"hp": 14,
-				"id": "knight",
-				"name": "Knight",
-				"text": "Moves only in L-shaped jumps, like the chess piece, over anything in the way.",
-				"touch": 60
-			},
-			{
-				"elite_hp": 28,
-				"elite_touch": 90,
-				"from": 56,
-				"hp": 12,
-				"id": "ninja",
-				"name": "Ninja",
-				"text": "Only an outline while it sneaks up; it shows itself just before it strikes.",
-				"touch": 70
-			},
-			{
-				"elite_hp": 80,
-				"elite_touch": 30,
-				"from": 61,
-				"hp": 40,
-				"id": "spawner",
-				"name": "Roulette spawner",
-				"text": "A tower that doesn't move but keeps calling in enemies of any kind met so far (they pay no gold).",
-				"touch": 20
+				"id": "shield",
+				"name": "Shield bearer",
+				"text": "Blocks every hit from the front and turns slowly to face you. Get around it.",
+				"touch": 50
 			},
 			{
 				"elite_hp": 18,
 				"elite_touch": 30,
-				"from": 66,
+				"from": 21,
 				"hp": 8,
 				"id": "pawn",
 				"name": "Pawn",
@@ -251,9 +191,249 @@
 				"touch": 20
 			},
 			{
+				"elite_hp": 32,
+				"elite_touch": 80,
+				"from": 21,
+				"hp": 14,
+				"id": "knight",
+				"name": "Knight",
+				"text": "Moves only in L-shaped jumps, like the chess piece, over anything in the way.",
+				"touch": 60
+			},
+			{
+				"elite_hp": 24,
+				"elite_touch": 70,
+				"from": 26,
+				"hp": 10,
+				"id": "gemini",
+				"name": "Gemini",
+				"text": "Come in pairs and chase you. Beat both within 3 seconds of each other, or the first comes back with half its HP.",
+				"touch": 50
+			},
+			{
+				"elite_hp": 14,
+				"elite_touch": 30,
+				"from": 26,
+				"hp": 6,
+				"id": "bomber",
+				"name": "Bomber",
+				"text": "Rushes you, lights its fuse up close (red circle) and bursts. Beaten before it bursts, it just pops.",
+				"touch": 20
+			},
+			{
+				"elite_hp": 28,
+				"elite_touch": 50,
+				"from": 31,
+				"hp": 12,
+				"id": "spear",
+				"name": "Spear goblin",
+				"text": "Closes in, then thrusts its spear along a short red line.",
+				"touch": 40
+			},
+			{
+				"elite_hp": 28,
+				"elite_touch": 40,
+				"from": 31,
+				"hp": 12,
+				"id": "trapper",
+				"name": "Trapper",
+				"text": "Keeps its distance and hides spike traps on the floor near you. A trap shows red just before it springs.",
+				"touch": 30
+			},
+			{
+				"elite_hp": 28,
+				"elite_touch": 50,
+				"from": 36,
+				"hp": 12,
+				"id": "teleporter",
+				"name": "Teleporter",
+				"text": "Marks you with a \"!\", then a red circle where you stand, and appears there to strike. Keep moving.",
+				"touch": 40
+			},
+			{
+				"elite_hp": 30,
+				"elite_touch": 30,
+				"from": 36,
+				"hp": 14,
+				"id": "healer",
+				"name": "Healer",
+				"text": "Keeps away and heals the most hurt enemy in the room every few seconds (not other healers).",
+				"touch": 20
+			},
+			{
+				"elite_hp": 32,
+				"elite_touch": 50,
+				"from": 41,
+				"hp": 14,
+				"id": "whip",
+				"name": "Whip master",
+				"text": "Gets close, then cracks its whip four times along a line in front of it (shown in red), then rests.",
+				"touch": 40
+			},
+			{
+				"elite_hp": 36,
+				"elite_touch": 80,
+				"from": 41,
+				"hp": 16,
+				"id": "sentinel",
+				"name": "Sentinel",
+				"text": "Only moves while you're moving, and fast. Stand still and it stops.",
+				"touch": 60
+			},
+			{
+				"elite_hp": 36,
+				"elite_touch": 90,
+				"from": 46,
+				"hp": 16,
+				"id": "rook",
+				"name": "Rook",
+				"text": "Moves like the chess piece: slides any number of tiles in a straight line, after a red line shows the way.",
+				"touch": 70
+			},
+			{
+				"elite_hp": 36,
+				"elite_touch": 90,
+				"from": 46,
+				"hp": 16,
+				"id": "bishop",
+				"name": "Bishop",
+				"text": "Moves like the chess piece: slides any number of tiles along a diagonal, after a red line shows the way.",
+				"touch": 70
+			},
+			{
+				"elite_hp": 22,
+				"elite_touch": 40,
+				"from": 51,
+				"hp": 10,
+				"id": "poison_archer",
+				"name": "Poison archer",
+				"text": "An archer goblin whose arrows poison you. Elite: three arrows in a cone.",
+				"touch": 40
+			},
+			{
+				"elite_hp": 26,
+				"elite_touch": 20,
+				"from": 51,
+				"hp": 12,
+				"id": "leech",
+				"name": "Leech",
+				"text": "Latches on and drains you with poison while healing itself. Three hits knock it off.",
+				"touch": 15
+			},
+			{
+				"elite_hp": 45,
+				"elite_touch": 50,
+				"from": 56,
+				"hp": 20,
+				"id": "spewer",
+				"name": "Spewer",
+				"text": "Slow, but grows a poison cloud around itself. Hard work for a sword.",
+				"touch": 40
+			},
+			{
+				"elite_hp": 36,
+				"elite_touch": 40,
+				"from": 56,
+				"hp": 16,
+				"id": "builder",
+				"name": "Wall builder",
+				"text": "Puts up short walls of bricks between you. Each brick explodes a second after it's knocked down, so step away.",
+				"touch": 30
+			},
+			{
+				"elite_hp": 40,
+				"elite_touch": 40,
+				"from": 61,
+				"hp": 18,
+				"id": "cannoneer",
+				"name": "Cannoneer",
+				"text": "Fires quick bursts of small cannonballs over walls (red circles where they land).",
+				"touch": 30
+			},
+			{
+				"elite_hp": 40,
+				"elite_touch": 60,
+				"from": 61,
+				"hp": 18,
+				"id": "paladin",
+				"name": "Paladin",
+				"text": "Chases you, and every few seconds heals the enemies around it (not other paladins).",
+				"touch": 40
+			},
+			{
+				"elite_hp": 28,
+				"elite_touch": 90,
+				"from": 66,
+				"hp": 12,
+				"id": "ninja",
+				"name": "Ninja",
+				"text": "Only an outline while it sneaks up; it shows itself just before it strikes.",
+				"touch": 70
+			},
+			{
+				"elite_hp": 30,
+				"elite_touch": 50,
+				"from": 66,
+				"hp": 14,
+				"id": "darkness",
+				"name": "Darkness",
+				"text": "Every few seconds the room goes black around you. Warnings still show in the dark.",
+				"touch": 40
+			},
+			{
+				"elite_hp": 28,
+				"elite_touch": 50,
+				"from": 71,
+				"hp": 12,
+				"id": "poison_frog",
+				"name": "Poison frog",
+				"text": "Hops about like a frog and splashes poison where it lands.",
+				"touch": 40
+			},
+			{
+				"elite_hp": 80,
+				"elite_touch": 30,
+				"from": 71,
+				"hp": 40,
+				"id": "goblin_spawner",
+				"name": "Goblin hut",
+				"text": "Doesn't move, but keeps sending out sword goblins (they pay no gold).",
+				"touch": 20
+			},
+			{
+				"elite_hp": 65,
+				"elite_touch": 40,
+				"from": 76,
+				"hp": 30,
+				"id": "catapult",
+				"name": "Catapult",
+				"text": "Slow, with a huge red circle and plenty of warning. Just get out of it.",
+				"touch": 30
+			},
+			{
+				"elite_hp": 36,
+				"elite_touch": 40,
+				"from": 76,
+				"hp": 16,
+				"id": "trailer",
+				"name": "Trailer",
+				"text": "Leaves a trail of poison behind it that lasts several seconds.",
+				"touch": 30
+			},
+			{
+				"elite_hp": 90,
+				"elite_touch": 80,
+				"from": 81,
+				"hp": 40,
+				"id": "poison_dragon",
+				"name": "Poison dragon",
+				"text": "A dragon with poison fireballs from afar and poison breath up close.",
+				"touch": 60
+			},
+			{
 				"elite_hp": 26,
 				"elite_touch": 40,
-				"from": 71,
+				"from": 81,
 				"hp": 12,
 				"id": "cloud",
 				"name": "Cloud",
@@ -261,14 +441,64 @@
 				"touch": 30
 			},
 			{
+				"elite_hp": 100,
+				"elite_touch": 80,
+				"from": 86,
+				"hp": 45,
+				"id": "ettinsmoor",
+				"name": "Ettinsmoor",
+				"text": "A two-headed giant that leaps over everything and lands near you (red circle).",
+				"touch": 60
+			},
+			{
+				"elite_hp": 80,
+				"elite_touch": 30,
+				"from": 86,
+				"hp": 40,
+				"id": "spawner",
+				"name": "Roulette spawner",
+				"text": "A tower that doesn't move but keeps calling in enemies of any kind met so far (they pay no gold).",
+				"touch": 20
+			},
+			{
+				"elite_hp": 36,
+				"elite_touch": 40,
+				"from": 91,
+				"hp": 16,
+				"id": "ballista",
+				"name": "Ballista",
+				"text": "Slow and heavy: a wide red lane shows its next bolt, which hits hard. Step out of the lane.",
+				"touch": 30
+			},
+			{
+				"elite_hp": 80,
+				"elite_touch": 50,
+				"from": 91,
+				"hp": 35,
+				"id": "lich",
+				"name": "Lich",
+				"text": "Raises beaten enemies back up and fires magic at you.",
+				"touch": 40
+			},
+			{
 				"elite_hp": 90,
 				"elite_touch": 80,
-				"from": 76,
+				"from": 96,
 				"hp": 40,
 				"id": "dragon",
 				"name": "Dragon",
 				"text": "From afar it lobs fireballs (red circles); up close it breathes fire in a cone in front of it.",
 				"touch": 60
+			},
+			{
+				"elite_hp": 70,
+				"elite_touch": 40,
+				"from": 96,
+				"hp": 30,
+				"id": "meteorologist",
+				"name": "\"Meteorologist\"",
+				"text": "Doesn't forecast the weather: it brings it. Calls down meteors around you (red circles).",
+				"touch": 30
 			}
 		],
 		"floors": 100,

@@ -172,7 +172,7 @@ def corridors(d):
 <h2>Gold</h2>
 <ul>
 <li>{gd['normal']} gold for a normal enemy, {gd['elite']} for an elite, {gd['boss']} for a boss, times the floor's <strong>phase</strong>: floors 1&ndash;5 &times;1, 6&ndash;10 &times;2, 11&ndash;15 &times;3, and so on.
-Enemies that other enemies bring in (a boss's slimes, a split slime, a roulette spawner's calls, a Gemini twin back on its feet) pay nothing.</li>
+Enemies that other enemies bring in (a boss's slimes, a split slime, a roulette spawner's calls, a goblin hut's goblins, a lich's raised dead, a Gemini twin back on its feet) pay nothing. Gold a thief got away with is gone; beat it first to get it back.</li>
 <li>Gold you pick up belongs to the run. Take the stairs out and it all goes to your bank. If you die (or quit in the middle), only {c['death_keep_pct']}% of it does.</li>
 <li>Banked gold buys upgrades at camp.</li>
 </ul>
@@ -195,8 +195,8 @@ Bomb blasts reach {c['bomb_radius']:g} tiles from where they land; the sword &am
 <p>Potions last until the end of the floor. A <strong>sanctuary</strong> offers a choice of one: heal half your HP, or open its chest for a free potion.</p>
 
 <h2>Enemies</h2>
-<p>Elites are bigger, with a purple outline. A new kind of enemy joins every five floors, starting on floor 6 (just after each boss).
-On the floors after it joins, about {c['new_share_pct']:g}% of fights include some of the newest kind. Every earlier kind can still turn up, but the older a kind is, the less often it does.
+<p>Elites are bigger, with a purple outline. Two new kinds of enemy join every five floors, starting on floor 6 (just after each boss), with the tougher ones deeper down.
+On the floors after they join, about {c['new_share_pct']:g}% of fights include some of the newest pair. Every earlier kind can still turn up, but the older a kind is, the less often it does.
 Red on the floor always means something is about to land there. HP and damage below are floor 1 numbers (they grow as shown under Deeper floors).</p>
 {enemies}
 
