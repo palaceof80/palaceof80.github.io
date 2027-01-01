@@ -205,7 +205,7 @@ Red on the floor always means something is about to land there. HP and damage be
 {enemies}
 
 <h3>Bosses</h3>
-<p>Every fifth floor ends with a boss, alone or with helpers, in a room changed for the fight. Each one builds on the enemies from the floors just before it, and most change at half HP (the mark in the middle of the boss's bar).</p>
+<p>Every fifth floor ends with a boss, alone or with helpers, in a room changed for the fight. The first time you ever beat each one, you also get {c['first_win_mult']} times its gold (only once per boss, even after starting over). Each one builds on the enemies from the floors just before it, and most change at half HP (the mark in the middle of the boss's bar).</p>
 {bosses}
 
 <h3>Deeper floors</h3>
@@ -213,6 +213,6 @@ Red on the floor always means something is about to land there. HP and damage be
 {deep}
 
 <h2>Dust</h2>
-<p>+{dust['room']} dust for each fight room you clear, +{dust['elite']} for an elite room, +{dust['boss']} for a boss, and +{dust['new_floor']} the first time you reach a new deepest floor. The game's daily dust limit applies.</p>
+<p>+{dust['room']} dust for each fight room you clear, +{dust['elite']} for an elite room, +{dust['boss']} for a boss, +{dust['new_floor']} the first time you reach a new deepest floor, and +1 for the dust mote that about {dust['mote_pct']:g}% of rooms have floating in them. The game's daily dust limit applies.</p>
 <p class="fine">Numbers may change while the game is being balanced.</p>
 """

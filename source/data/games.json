@@ -178,6 +178,7 @@
 		"dust": {
 			"boss": 10,
 			"elite": 2,
+			"mote_pct": 3.0,
 			"new_floor": 5,
 			"room": 1
 		},
@@ -603,6 +604,7 @@
 				"touch": 30
 			}
 		],
+		"first_win_mult": 5,
 		"floors": 100,
 		"gold": {
 			"boss": 10,
