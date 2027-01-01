@@ -213,6 +213,6 @@ Red on the floor always means something is about to land there. HP and damage be
 {deep}
 
 <h2>Dust</h2>
-<p>+{dust['room']} dust for each fight room you clear, +{dust['elite']} for an elite room, +{dust['boss']} for a boss, +{dust['new_floor']} the first time you reach a new deepest floor, and +1 for the dust mote that about {dust['mote_pct']:g}% of rooms have floating in them. The game's daily dust limit applies.</p>
+<p>+{dust['room']} dust for each fight room you clear, +{dust['elite']} for an elite room, +{dust['boss']} for a boss, +{dust['new_floor']} the first time you reach a new deepest floor, and +1 for the dust mote that about {dust['mote_pct']:g}% of rooms have floating in them (those rooms twinkle on the map from the start of the floor). The game's daily dust limit applies.</p>
 <p class="fine">Numbers may change while the game is being balanced.</p>
 """
